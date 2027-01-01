@@ -15,7 +15,8 @@
     const link = links[index];
     image.src = link.href;
     image.alt = link.querySelector('img').alt;
-    label.textContent = link.parentElement.querySelector('figcaption').textContent.trim();
+    const caption = link.parentElement.querySelector('figcaption');
+    label.textContent = caption.dataset.viewerCaption || caption.textContent.trim();
     number.textContent = (active + 1) + ' / ' + links.length;
     prev.disabled = active === 0;
     next.disabled = active === links.length - 1;
@@ -36,3 +37,4 @@
   });
   viewer.addEventListener('close', () => { if (origin) origin.focus({preventScroll:true}); });
 })();
+
