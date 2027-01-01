@@ -1,12 +1,1778 @@
 [
   {
+    "file": "2027-01-01-january1a-signed.jpg",
+    "original_filename": "January1a.jpg",
+    "date": "2027-01-01",
+    "modified": "2027-01-01T12:30:32",
+    "date_basis": "explicit drawing batch date; source modification time retained",
+    "width": 2000,
+    "height": 2080,
+    "archive_id": "BJS-20270101-001",
+    "selected": false,
+    "sha256": "d57c261a98e99fa55a8e79ea408a40e2eab0d06752b7fca5ed8bf50be15cb8ba",
+    "original_width": 2000,
+    "original_height": 2000,
+    "edition": "BJS-Helvetica-v2",
+    "edition_sha256": "58103c148b66ffbfe55a54fdf87308b9d232fa77d63c2a24a3d186315f1df480",
+    "source_file": "2027-01-01-january1a.jpg",
+    "edition_title": "January1a 2027"
+  },
+  {
+    "file": "2027-01-01-january1b-signed.jpg",
+    "original_filename": "january1b.jpg",
+    "date": "2027-01-01",
+    "modified": "2027-01-01T12:30:32",
+    "date_basis": "explicit drawing batch date; source modification time retained",
+    "width": 2000,
+    "height": 2080,
+    "archive_id": "BJS-20270101-002",
+    "selected": false,
+    "sha256": "ef7351c8d22c9546084c0a844e4fe68770405a51ff69bf6e4e070878c2e873ed",
+    "original_width": 2000,
+    "original_height": 2000,
+    "edition": "BJS-Helvetica-v2",
+    "edition_sha256": "62677375c7e3318a44b69f6140e17da6e87e68027dd7b50d592c89cecd5ec5bd",
+    "source_file": "2027-01-01-january1b.jpg",
+    "edition_title": "january1b 2027"
+  },
+  {
+    "file": "2027-01-01-dec1ajan1d-signed.jpg",
+    "original_filename": "dec1ajan1d.jpg",
+    "date": "2027-01-01",
+    "modified": "2027-01-01T12:35:20",
+    "date_basis": "explicit drawing batch date; source modification time retained",
+    "width": 2000,
+    "height": 2080,
+    "archive_id": "BJS-20270101-003",
+    "selected": false,
+    "sha256": "2205b29b514f248405db55672fb14ac7b23c79aa0c4cf34bcb3b28faf9e05d34",
+    "original_width": 2000,
+    "original_height": 2000,
+    "edition": "BJS-Helvetica-v2",
+    "edition_sha256": "cb2faae03ea8d51962a2e82930a4ff7c40f541abff63e4e609874dd09f459ed0",
+    "source_file": "2027-01-01-dec1ajan1d.jpg",
+    "edition_title": "dec1ajan1d 2027"
+  },
+  {
+    "file": "2027-01-01-jan1c-signed.jpg",
+    "original_filename": "Jan1c.jpg",
+    "date": "2027-01-01",
+    "modified": "2027-01-01T12:35:22",
+    "date_basis": "explicit drawing batch date; source modification time retained",
+    "width": 2000,
+    "height": 2080,
+    "archive_id": "BJS-20270101-004",
+    "selected": false,
+    "sha256": "37485ebfe978de73e5c9bc36e12ebb6c81af5cc41e7cd7ff1d4053c538c9a2ef",
+    "original_width": 2000,
+    "original_height": 2000,
+    "edition": "BJS-Helvetica-v2",
+    "edition_sha256": "c318cdb63e6266dbbd57bede47430266435cfea96c006a96acbb956ed20ed689",
+    "source_file": "2027-01-01-jan1c.jpg",
+    "edition_title": "Jan1c 2027"
+  },
+  {
+    "file": "2027-01-01-jan1d-signed.jpg",
+    "original_filename": "jan1d.jpg",
+    "date": "2027-01-01",
+    "modified": "2027-01-01T12:36:38",
+    "date_basis": "explicit drawing batch date; source modification time retained",
+    "width": 2000,
+    "height": 2080,
+    "archive_id": "BJS-20270101-005",
+    "selected": false,
+    "sha256": "2fa4aa8cff64fdfd3e14cea9be9a3bb0817f06542bff791f481d3e39366edab4",
+    "original_width": 2000,
+    "original_height": 2000,
+    "edition": "BJS-Helvetica-v2",
+    "edition_sha256": "a34c6bc5e41037283524a478a50e92c6fd16a71a7468d12643ee8e34ceb1ec97",
+    "source_file": "2027-01-01-jan1d.jpg",
+    "edition_title": "jan1d 2027"
+  },
+  {
+    "file": "2027-01-01-jan1g-signed.jpg",
+    "original_filename": "jan1g.jpg",
+    "date": "2027-01-01",
+    "modified": "2027-01-01T12:45:26",
+    "date_basis": "explicit drawing batch date; source modification time retained",
+    "width": 2000,
+    "height": 2080,
+    "archive_id": "BJS-20270101-006",
+    "selected": false,
+    "sha256": "eb1e751cc3929d5284e65783a6f714c83d980779f37758ca75142e8b58a668f1",
+    "original_width": 2000,
+    "original_height": 2000,
+    "edition": "BJS-Helvetica-v2",
+    "edition_sha256": "ae7f7e8686b88b3152a92cb5282c9758f149cf02cfab47fc3812f8f2e6ade3e5",
+    "source_file": "2027-01-01-jan1g.jpg",
+    "edition_title": "jan1g 2027"
+  },
+  {
+    "file": "2027-01-01-jan1h-signed.jpg",
+    "original_filename": "jan1h.jpg",
+    "date": "2027-01-01",
+    "modified": "2027-01-01T12:45:26",
+    "date_basis": "explicit drawing batch date; source modification time retained",
+    "width": 2000,
+    "height": 2080,
+    "archive_id": "BJS-20270101-007",
+    "selected": false,
+    "sha256": "dc2df148db1dbe6e9646e2bec1a917ff47731e461991c01f324293ae85fefa51",
+    "original_width": 2000,
+    "original_height": 2000,
+    "edition": "BJS-Helvetica-v2",
+    "edition_sha256": "865530626e372f903a447932725492cdcef36b4bc5c7108c99a17181a5749ce4",
+    "source_file": "2027-01-01-jan1h.jpg",
+    "edition_title": "jan1h 2027"
+  },
+  {
+    "file": "2027-01-01-jan1f-signed.jpg",
+    "original_filename": "jan1f.jpg",
+    "date": "2027-01-01",
+    "modified": "2027-01-01T12:45:28",
+    "date_basis": "explicit drawing batch date; source modification time retained",
+    "width": 2000,
+    "height": 2080,
+    "archive_id": "BJS-20270101-008",
+    "selected": false,
+    "sha256": "e35c8b32198dc171613f5b48f05379f27ee9e934416311c87d176ab3fce399a0",
+    "original_width": 2000,
+    "original_height": 2000,
+    "edition": "BJS-Helvetica-v2",
+    "edition_sha256": "7ff7de363648f41b1bfd16cf96a83d7d564af419fc7f09314ad0ca58ff78a8b0",
+    "source_file": "2027-01-01-jan1f.jpg",
+    "edition_title": "jan1f 2027"
+  },
+  {
+    "file": "2027-01-01-jan1i-signed.jpg",
+    "original_filename": "jan1i.jpg",
+    "date": "2027-01-01",
+    "modified": "2027-01-01T12:48:12",
+    "date_basis": "explicit drawing batch date; source modification time retained",
+    "width": 2000,
+    "height": 2080,
+    "archive_id": "BJS-20270101-009",
+    "selected": false,
+    "sha256": "48d661dc4c44337327d22ace60d392850bcb083047c536331be7673a08bc9a13",
+    "original_width": 2000,
+    "original_height": 2000,
+    "edition": "BJS-Helvetica-v2",
+    "edition_sha256": "88fff06daf4a2a3ae76b07585ade5d70bff8cbeae25ae07487a737e94f0a9292",
+    "source_file": "2027-01-01-jan1i.jpg",
+    "edition_title": "jan1i 2027"
+  },
+  {
+    "file": "2027-01-01-jan1j-signed.jpg",
+    "original_filename": "jan1j.jpg",
+    "date": "2027-01-01",
+    "modified": "2027-01-01T12:51:14",
+    "date_basis": "explicit drawing batch date; source modification time retained",
+    "width": 2000,
+    "height": 2080,
+    "archive_id": "BJS-20270101-010",
+    "selected": false,
+    "sha256": "c9f048ff548d6331d7fef4946da8889e8ef0fc752029da30983825f30ab0a4c6",
+    "original_width": 2000,
+    "original_height": 2000,
+    "edition": "BJS-Helvetica-v2",
+    "edition_sha256": "ded8146cea3d546340916d658c2159b7d7b90f4c67027a277294973f99575b18",
+    "source_file": "2027-01-01-jan1j.jpg",
+    "edition_title": "jan1j 2027"
+  },
+  {
+    "file": "2027-01-01-jan1k-signed.jpg",
+    "original_filename": "jan1k.jpg",
+    "date": "2027-01-01",
+    "modified": "2027-01-01T12:53:10",
+    "date_basis": "explicit drawing batch date; source modification time retained",
+    "width": 2000,
+    "height": 2080,
+    "archive_id": "BJS-20270101-011",
+    "selected": false,
+    "sha256": "0390c79b162207977e91ee3fb065c7d2ce5df3a5dabba868782901bd52abb23b",
+    "original_width": 2000,
+    "original_height": 2000,
+    "edition": "BJS-Helvetica-v2",
+    "edition_sha256": "93a781f535803ba42d7195924fcf49723e30794c125a01b533e0f0ca9d3b53d5",
+    "source_file": "2027-01-01-jan1k.jpg",
+    "edition_title": "jan1k 2027"
+  },
+  {
+    "file": "2027-01-01-jan1l-signed.jpg",
+    "original_filename": "jan1l.jpg",
+    "date": "2027-01-01",
+    "modified": "2027-01-01T12:54:16",
+    "date_basis": "explicit drawing batch date; source modification time retained",
+    "width": 2000,
+    "height": 2080,
+    "archive_id": "BJS-20270101-012",
+    "selected": false,
+    "sha256": "d77a9d55394b6e294d14066b1122fbb330f1c1ee9068a19843d3b86593c14fef",
+    "original_width": 2000,
+    "original_height": 2000,
+    "edition": "BJS-Helvetica-v2",
+    "edition_sha256": "931acecce38797afe68f19291e7e0f404483b9f4612f9553d215c4c425eb74f7",
+    "source_file": "2027-01-01-jan1l.jpg",
+    "edition_title": "jan1l 2027"
+  },
+  {
+    "file": "2027-01-01-jan1m-signed.jpg",
+    "original_filename": "jan1m.jpg",
+    "date": "2027-01-01",
+    "modified": "2027-01-01T12:56:06",
+    "date_basis": "explicit drawing batch date; source modification time retained",
+    "width": 2000,
+    "height": 2080,
+    "archive_id": "BJS-20270101-013",
+    "selected": false,
+    "sha256": "acdedb914b84ccb941e3d53b35e0409555a75605323634593b08b5144501ca94",
+    "original_width": 2000,
+    "original_height": 2000,
+    "edition": "BJS-Helvetica-v2",
+    "edition_sha256": "f01c89d6a523a03405a32f6505121d8fb3aedb67a0a2e5bfab02ac4f0dd1afea",
+    "source_file": "2027-01-01-jan1m.jpg",
+    "edition_title": "jan1m 2027"
+  },
+  {
+    "file": "2027-01-01-jan1n-signed.jpg",
+    "original_filename": "jan1n.jpg",
+    "date": "2027-01-01",
+    "modified": "2027-01-01T12:57:16",
+    "date_basis": "explicit drawing batch date; source modification time retained",
+    "width": 2000,
+    "height": 2080,
+    "archive_id": "BJS-20270101-014",
+    "selected": false,
+    "sha256": "af24d3514be4826f275a6549ae84da7f1d1f24fc1da15cbe040c032db7974bb9",
+    "original_width": 2000,
+    "original_height": 2000,
+    "edition": "BJS-Helvetica-v2",
+    "edition_sha256": "830c37d7a75a12c0c9af5f6f54015aa340f0ec264f48e8cbe64fe42f9c14bf9b",
+    "source_file": "2027-01-01-jan1n.jpg",
+    "edition_title": "jan1n 2027"
+  },
+  {
+    "file": "2027-01-01-jan1o-signed.jpg",
+    "original_filename": "jan1o.jpg",
+    "date": "2027-01-01",
+    "modified": "2027-01-01T12:59:16",
+    "date_basis": "explicit drawing batch date; source modification time retained",
+    "width": 2000,
+    "height": 2080,
+    "archive_id": "BJS-20270101-015",
+    "selected": false,
+    "sha256": "5cfee95b2e3846ce1d5ca21064b2013975777c0b0f95f80d7ff26355625e9976",
+    "original_width": 2000,
+    "original_height": 2000,
+    "edition": "BJS-Helvetica-v2",
+    "edition_sha256": "cb47a396c8ab9cb5e5e679c9e17cbf6e8f4f671d9411bf39858cd5fdd77dac25",
+    "source_file": "2027-01-01-jan1o.jpg",
+    "edition_title": "jan1o 2027"
+  },
+  {
+    "file": "2027-01-01-jan1p-signed.jpg",
+    "original_filename": "jan1p.jpg",
+    "date": "2027-01-01",
+    "modified": "2027-01-01T13:02:46",
+    "date_basis": "explicit drawing batch date; source modification time retained",
+    "width": 2000,
+    "height": 2080,
+    "archive_id": "BJS-20270101-016",
+    "selected": false,
+    "sha256": "12569423e60f1e28f90c751785a3c15aeeaf7f37ad76df05fb38a7b146a902f9",
+    "original_width": 2000,
+    "original_height": 2000,
+    "edition": "BJS-Helvetica-v2",
+    "edition_sha256": "aba9f12af747c855b0d3457384ace6d19d1d0476b376c1c68838c55e0f1bc5da",
+    "source_file": "2027-01-01-jan1p.jpg",
+    "edition_title": "jan1p 2027"
+  },
+  {
+    "file": "2027-01-01-jan1s-signed.jpg",
+    "original_filename": "jan1s.jpg",
+    "date": "2027-01-01",
+    "modified": "2027-01-01T13:12:04",
+    "date_basis": "explicit drawing batch date; source modification time retained",
+    "width": 2000,
+    "height": 2080,
+    "archive_id": "BJS-20270101-017",
+    "selected": false,
+    "sha256": "de181ae42be2780ab17551b4d66897d89bf28cb0da63dad0207f39357766cf1f",
+    "original_width": 2000,
+    "original_height": 2000,
+    "edition": "BJS-Helvetica-v2",
+    "edition_sha256": "d15788de87a6f61ffb3bb147e0d2a2188e63f9dfd663b3d34ef970753be786ff",
+    "source_file": "2027-01-01-jan1s.jpg",
+    "edition_title": "jan1s 2027"
+  },
+  {
+    "file": "2027-01-01-jan1r-signed.jpg",
+    "original_filename": "jan1r.jpg",
+    "date": "2027-01-01",
+    "modified": "2027-01-01T13:12:06",
+    "date_basis": "explicit drawing batch date; source modification time retained",
+    "width": 2000,
+    "height": 2080,
+    "archive_id": "BJS-20270101-018",
+    "selected": false,
+    "sha256": "7fac0aab2a9b27248dd8b8cfa342365781b3fe1ddebde79d339f4222ee0f67c8",
+    "original_width": 2000,
+    "original_height": 2000,
+    "edition": "BJS-Helvetica-v2",
+    "edition_sha256": "f8bad7e9892db90279ea61404e440a8ba6533efb103b32aa625c9a4d76e2c5a9",
+    "source_file": "2027-01-01-jan1r.jpg",
+    "edition_title": "jan1r 2027"
+  },
+  {
+    "file": "2027-01-01-jan1w-signed.jpg",
+    "original_filename": "jan1w.jpg",
+    "date": "2027-01-01",
+    "modified": "2027-01-01T13:17:18",
+    "date_basis": "explicit drawing batch date; source modification time retained",
+    "width": 2000,
+    "height": 2080,
+    "archive_id": "BJS-20270101-019",
+    "selected": false,
+    "sha256": "a9a4cb377985e5ce9695d75c80cb7002e77464e7e51e3adbe80b87c2fa3b43ee",
+    "original_width": 2000,
+    "original_height": 2000,
+    "edition": "BJS-Helvetica-v2",
+    "edition_sha256": "7f57e1b24fceb5a05303f894b660f8dd05d86b51a6c6ea85aa3a7649f9c8f9d5",
+    "source_file": "2027-01-01-jan1w.jpg",
+    "edition_title": "jan1w 2027"
+  },
+  {
+    "file": "2027-01-01-jan1t-signed.jpg",
+    "original_filename": "jan1t.jpg",
+    "date": "2027-01-01",
+    "modified": "2027-01-01T13:17:20",
+    "date_basis": "explicit drawing batch date; source modification time retained",
+    "width": 2000,
+    "height": 2080,
+    "archive_id": "BJS-20270101-020",
+    "selected": false,
+    "sha256": "d6278ec6b12a2e99c5d64b8461093eb23991048adb9acc79a248d1a0778f5b9b",
+    "original_width": 2000,
+    "original_height": 2000,
+    "edition": "BJS-Helvetica-v2",
+    "edition_sha256": "d386ef9ab7ea09977d0574f52744cc845f4d66f968c00274ea493a92d47bb18f",
+    "source_file": "2027-01-01-jan1t.jpg",
+    "edition_title": "jan1t 2027"
+  },
+  {
+    "file": "2027-01-01-jan1u-signed.jpg",
+    "original_filename": "jan1u.jpg",
+    "date": "2027-01-01",
+    "modified": "2027-01-01T13:17:20",
+    "date_basis": "explicit drawing batch date; source modification time retained",
+    "width": 2000,
+    "height": 2080,
+    "archive_id": "BJS-20270101-021",
+    "selected": false,
+    "sha256": "93261ba70cc115d55852b5b9e126c5ec1caa3cb45befc4896b9474d570e7cc0f",
+    "original_width": 2000,
+    "original_height": 2000,
+    "edition": "BJS-Helvetica-v2",
+    "edition_sha256": "393e584f6f19f28c3f6b7251b79aacb2b885e68a7e6451dc6e9ac487e6dcb960",
+    "source_file": "2027-01-01-jan1u.jpg",
+    "edition_title": "jan1u 2027"
+  },
+  {
+    "file": "2027-01-01-jan1v-signed.jpg",
+    "original_filename": "jan1v.jpg",
+    "date": "2027-01-01",
+    "modified": "2027-01-01T13:17:20",
+    "date_basis": "explicit drawing batch date; source modification time retained",
+    "width": 2000,
+    "height": 2080,
+    "archive_id": "BJS-20270101-022",
+    "selected": false,
+    "sha256": "3c7b7baa4a7846774bdc4053050b37692ab21b2c3c2ec47a52373240c1575b35",
+    "original_width": 2000,
+    "original_height": 2000,
+    "edition": "BJS-Helvetica-v2",
+    "edition_sha256": "34327472d269481cc7e9761690e3521f53a97f0913d24ed7af770f102ccc8765",
+    "source_file": "2027-01-01-jan1v.jpg",
+    "edition_title": "jan1v 2027"
+  },
+  {
+    "file": "2027-01-01-jan1q-signed.jpg",
+    "original_filename": "jan1q.jpg",
+    "date": "2027-01-01",
+    "modified": "2027-01-01T13:17:22",
+    "date_basis": "explicit drawing batch date; source modification time retained",
+    "width": 2000,
+    "height": 2080,
+    "archive_id": "BJS-20270101-023",
+    "selected": false,
+    "sha256": "9a017d48094aca7b3df3b6cc111758280aaca31a6a99ce201f819b9def99f730",
+    "original_width": 2000,
+    "original_height": 2000,
+    "edition": "BJS-Helvetica-v2",
+    "edition_sha256": "d05b5ec6bde47b706ed09ec101b25f9bcba2f3f06da65217dbe8428c75e2a3c9",
+    "source_file": "2027-01-01-jan1q.jpg",
+    "edition_title": "jan1q 2027"
+  },
+  {
+    "file": "2027-01-01-jan1x-signed.jpg",
+    "original_filename": "jan1x.jpg",
+    "date": "2027-01-01",
+    "modified": "2027-01-01T14:12:22",
+    "date_basis": "explicit drawing batch date; source modification time retained",
+    "width": 2000,
+    "height": 2080,
+    "archive_id": "BJS-20270101-024",
+    "selected": false,
+    "sha256": "475e47bf603b4e3fdfc404ccd3816cf60e303c7ce1c8c613a36c9d7a26275ec4",
+    "original_width": 2000,
+    "original_height": 2000,
+    "edition": "BJS-Helvetica-v2",
+    "edition_sha256": "3be2fb66accca9b3a591cbfead3a379b9b0eaec99a512bc904e9c9068f8cc8de",
+    "source_file": "2027-01-01-jan1x.jpg",
+    "edition_title": "jan1x 2027"
+  },
+  {
+    "file": "2027-01-01-jan1y-signed.jpg",
+    "original_filename": "jan1y.jpg",
+    "date": "2027-01-01",
+    "modified": "2027-01-01T15:46:44",
+    "date_basis": "explicit drawing batch date; source modification time retained",
+    "width": 2000,
+    "height": 2080,
+    "archive_id": "BJS-20270101-025",
+    "selected": false,
+    "sha256": "05fae7cc4601fcb0044e4f8ed505fb3c5fdfde505131bb169fa299fd9c1b9fc9",
+    "original_width": 2000,
+    "original_height": 2000,
+    "edition": "BJS-Helvetica-v2",
+    "edition_sha256": "b3aa91118d2356d9bc5e557eb1c9af2443107059dd6bdb1b25076be584e0c1c7",
+    "source_file": "2027-01-01-jan1y.jpg",
+    "edition_title": "jan1y 2027"
+  },
+  {
+    "file": "2027-01-01-jan1kk-signed.jpg",
+    "original_filename": "jan1kk.jpg",
+    "date": "2027-01-01",
+    "modified": "2027-01-01T15:59:20",
+    "date_basis": "explicit drawing batch date; source modification time retained",
+    "width": 2000,
+    "height": 2080,
+    "archive_id": "BJS-20270101-026",
+    "selected": false,
+    "sha256": "3657f9d514529c2fcd5bb946d601d4018b9d8f601594c4a5a7aaf39ef57edf16",
+    "original_width": 2000,
+    "original_height": 2000,
+    "edition": "BJS-Helvetica-v2",
+    "edition_sha256": "6ef504b5ba5551ecbf00f9836dfddb3531b023cd5d415488fe3d76c10d65b2b7",
+    "source_file": "2027-01-01-jan1kk.jpg",
+    "edition_title": "jan1kk 2027"
+  },
+  {
+    "file": "2027-01-01-jan1jj-signed.jpg",
+    "original_filename": "jan1jj.jpg",
+    "date": "2027-01-01",
+    "modified": "2027-01-01T15:59:22",
+    "date_basis": "explicit drawing batch date; source modification time retained",
+    "width": 2000,
+    "height": 2080,
+    "archive_id": "BJS-20270101-027",
+    "selected": false,
+    "sha256": "943288e08814d74eff9e751ba917f80a835ca25bafe4c714550d559316d967de",
+    "original_width": 2000,
+    "original_height": 2000,
+    "edition": "BJS-Helvetica-v2",
+    "edition_sha256": "7f71ea8f3af9b7305891d1fcdd41bdbb6a59a919f29bc9804016a50efa43d0db",
+    "source_file": "2027-01-01-jan1jj.jpg",
+    "edition_title": "jan1jj 2027"
+  },
+  {
+    "file": "2027-01-01-jan1mm-signed.jpg",
+    "original_filename": "jan1mm.jpg",
+    "date": "2027-01-01",
+    "modified": "2027-01-01T16:03:10",
+    "date_basis": "explicit drawing batch date; source modification time retained",
+    "width": 2000,
+    "height": 2080,
+    "archive_id": "BJS-20270101-028",
+    "selected": false,
+    "sha256": "57ce8427cb73190206871e52e147880cd6b6155f402f914d9aff528030b429c8",
+    "original_width": 2000,
+    "original_height": 2000,
+    "edition": "BJS-Helvetica-v2",
+    "edition_sha256": "2e9b93165a50d66f0eb216e5fc5a9926c2d3bb9def97ba8e974dccbd5b21c1d2",
+    "source_file": "2027-01-01-jan1mm.jpg",
+    "edition_title": "jan1mm 2027"
+  },
+  {
+    "file": "2027-01-01-jan1oo-signed.jpg",
+    "original_filename": "jan1oo.jpg",
+    "date": "2027-01-01",
+    "modified": "2027-01-01T16:05:38",
+    "date_basis": "explicit drawing batch date; source modification time retained",
+    "width": 2000,
+    "height": 2080,
+    "archive_id": "BJS-20270101-029",
+    "selected": false,
+    "sha256": "991cdcf72ec7953aa89d9d9748d0d6fd03b0efcfb0afcb20536e676a8df7b9fb",
+    "original_width": 2000,
+    "original_height": 2000,
+    "edition": "BJS-Helvetica-v2",
+    "edition_sha256": "158359bd48da7349f5b51e77f87aa84e9dc9525d95933ce308574869326f9e1a",
+    "source_file": "2027-01-01-jan1oo.jpg",
+    "edition_title": "jan1oo 2027"
+  },
+  {
+    "file": "2027-01-01-jan1nn-signed.jpg",
+    "original_filename": "jan1nn.jpg",
+    "date": "2027-01-01",
+    "modified": "2027-01-01T16:06:36",
+    "date_basis": "explicit drawing batch date; source modification time retained",
+    "width": 2000,
+    "height": 2080,
+    "archive_id": "BJS-20270101-030",
+    "selected": false,
+    "sha256": "518022defd04fd940749f6bf1e6dc048d56647fff0064c26516ae54e0cc56095",
+    "original_width": 2000,
+    "original_height": 2000,
+    "edition": "BJS-Helvetica-v2",
+    "edition_sha256": "0bdd54128daca5a1de1701bb0401f44f7d603627c0457b6764c8d1a501718a43",
+    "source_file": "2027-01-01-jan1nn.jpg",
+    "edition_title": "jan1nn 2027"
+  },
+  {
+    "file": "2027-01-01-jan1pp-signed.jpg",
+    "original_filename": "jan1pp.jpg",
+    "date": "2027-01-01",
+    "modified": "2027-01-01T16:06:36",
+    "date_basis": "explicit drawing batch date; source modification time retained",
+    "width": 2000,
+    "height": 2080,
+    "archive_id": "BJS-20270101-031",
+    "selected": false,
+    "sha256": "49a5796785eb64199a256bca548b3989bb219809c7b054daaa0d989614d570ba",
+    "original_width": 2000,
+    "original_height": 2000,
+    "edition": "BJS-Helvetica-v2",
+    "edition_sha256": "e98190fc4a68a48d2dce4d6367963207fb023dfbb1f24bdb3ab8ac8e9496f759",
+    "source_file": "2027-01-01-jan1pp.jpg",
+    "edition_title": "jan1pp 2027"
+  },
+  {
+    "file": "2027-01-01-jan1ll-signed.jpg",
+    "original_filename": "jan1ll.jpg",
+    "date": "2027-01-01",
+    "modified": "2027-01-01T16:06:38",
+    "date_basis": "explicit drawing batch date; source modification time retained",
+    "width": 2000,
+    "height": 2080,
+    "archive_id": "BJS-20270101-032",
+    "selected": false,
+    "sha256": "80b7f82230c888f77c198a17a0d93e29d5c0f6425c6a798b9c64bf273bf5bcea",
+    "original_width": 2000,
+    "original_height": 2000,
+    "edition": "BJS-Helvetica-v2",
+    "edition_sha256": "55920e8e6949520f5f04b8f0ed7cdc03f285c6c1ae622ccbf3d0d90ff4ee045a",
+    "source_file": "2027-01-01-jan1ll.jpg",
+    "edition_title": "jan1ll 2027"
+  },
+  {
+    "file": "2027-01-01-jan1tt-signed.jpg",
+    "original_filename": "jan1tt.jpg",
+    "date": "2027-01-01",
+    "modified": "2027-01-01T16:11:48",
+    "date_basis": "explicit drawing batch date; source modification time retained",
+    "width": 2000,
+    "height": 2080,
+    "archive_id": "BJS-20270101-033",
+    "selected": false,
+    "sha256": "85b3713a1bb692c05f5921a6c324aa4b52386e291054954f61370fbbdf1da3d8",
+    "original_width": 2000,
+    "original_height": 2000,
+    "edition": "BJS-Helvetica-v2",
+    "edition_sha256": "47500a6e94a082c6d6237bdd7fe7a30eb430a4e87db7bc4199d9c0a5a0bedeeb",
+    "source_file": "2027-01-01-jan1tt.jpg",
+    "edition_title": "jan1tt 2027"
+  },
+  {
+    "file": "2027-01-01-jan1rr-signed.jpg",
+    "original_filename": "jan1rr.jpg",
+    "date": "2027-01-01",
+    "modified": "2027-01-01T16:11:52",
+    "date_basis": "explicit drawing batch date; source modification time retained",
+    "width": 2000,
+    "height": 2080,
+    "archive_id": "BJS-20270101-034",
+    "selected": false,
+    "sha256": "6c91002ab6cbe435f0ec319895b9181b6344f3ac86bf2f47d661048fa32d02f6",
+    "original_width": 2000,
+    "original_height": 2000,
+    "edition": "BJS-Helvetica-v2",
+    "edition_sha256": "2b2cc382595d9a8976d0663a0923def4edd6a25eb3fb4feecff5218a2f08fbab",
+    "source_file": "2027-01-01-jan1rr.jpg",
+    "edition_title": "jan1rr 2027"
+  },
+  {
+    "file": "2027-01-01-jan1ss-signed.jpg",
+    "original_filename": "jan1ss.jpg",
+    "date": "2027-01-01",
+    "modified": "2027-01-01T16:11:52",
+    "date_basis": "explicit drawing batch date; source modification time retained",
+    "width": 2000,
+    "height": 2080,
+    "archive_id": "BJS-20270101-035",
+    "selected": false,
+    "sha256": "9375a7031a94b92046052c18546bd2ccaf5e0fa6457c24b6b2eb1fad9397639f",
+    "original_width": 2000,
+    "original_height": 2000,
+    "edition": "BJS-Helvetica-v2",
+    "edition_sha256": "d52510c7c5121c26b68d504cb441bae28d7f36ef53fb20c8dc15df8e38f0e371",
+    "source_file": "2027-01-01-jan1ss.jpg",
+    "edition_title": "jan1ss 2027"
+  },
+  {
+    "file": "2027-01-01-jan1ii-signed.jpg",
+    "original_filename": "jan1ii.jpg",
+    "date": "2027-01-01",
+    "modified": "2027-01-01T16:11:54",
+    "date_basis": "explicit drawing batch date; source modification time retained",
+    "width": 2000,
+    "height": 2080,
+    "archive_id": "BJS-20270101-036",
+    "selected": false,
+    "sha256": "d39fd034f19931cf8bbf370ff3b2e127ab793d8d9000f9cff512b2f649ac7bcc",
+    "original_width": 2000,
+    "original_height": 2000,
+    "edition": "BJS-Helvetica-v2",
+    "edition_sha256": "6cf7f6bbb356a1aa686d2fc7e1ef98525e1060417b6a8c9db1137117503827aa",
+    "source_file": "2027-01-01-jan1ii.jpg",
+    "edition_title": "jan1ii 2027"
+  },
+  {
+    "file": "2027-01-01-jan1qq-signed.jpg",
+    "original_filename": "jan1qq.jpg",
+    "date": "2027-01-01",
+    "modified": "2027-01-01T16:11:54",
+    "date_basis": "explicit drawing batch date; source modification time retained",
+    "width": 2000,
+    "height": 2080,
+    "archive_id": "BJS-20270101-037",
+    "selected": false,
+    "sha256": "6ceeb010b91a5968c30526a0505ea6373b155ac924d67de65261cad28dbc8f8f",
+    "original_width": 2000,
+    "original_height": 2000,
+    "edition": "BJS-Helvetica-v2",
+    "edition_sha256": "5c767c4df21e88818428d104dc85f014d2b2396a6dcb01505bfc776f5b110ebf",
+    "source_file": "2027-01-01-jan1qq.jpg",
+    "edition_title": "jan1qq 2027"
+  },
+  {
+    "file": "2027-01-01-jan1gg-signed.jpg",
+    "original_filename": "jan1gg.jpg",
+    "date": "2027-01-01",
+    "modified": "2027-01-01T16:11:56",
+    "date_basis": "explicit drawing batch date; source modification time retained",
+    "width": 2000,
+    "height": 2080,
+    "archive_id": "BJS-20270101-038",
+    "selected": false,
+    "sha256": "012910e6c4856855e3aafed8d398659310ef25899516f967be2d95cd25c86924",
+    "original_width": 2000,
+    "original_height": 2000,
+    "edition": "BJS-Helvetica-v2",
+    "edition_sha256": "f49f7d5e7d4dd5977bcbc346a7b5e3fdcb652ca2ea9ba6a15da26935939d1ee7",
+    "source_file": "2027-01-01-jan1gg.jpg",
+    "edition_title": "jan1gg 2027"
+  },
+  {
+    "file": "2027-01-01-jan1hh-signed.jpg",
+    "original_filename": "jan1hh.jpg",
+    "date": "2027-01-01",
+    "modified": "2027-01-01T16:11:56",
+    "date_basis": "explicit drawing batch date; source modification time retained",
+    "width": 2000,
+    "height": 2080,
+    "archive_id": "BJS-20270101-039",
+    "selected": false,
+    "sha256": "84c9a0bb0115c62900e8e250e3143d631dadf16b2849beee0954dcdf81e8c98b",
+    "original_width": 2000,
+    "original_height": 2000,
+    "edition": "BJS-Helvetica-v2",
+    "edition_sha256": "6ab10f9ac65d0492628b9b6b2d60b68f6b8811d224d50bbb7acc62357ef15543",
+    "source_file": "2027-01-01-jan1hh.jpg",
+    "edition_title": "jan1hh 2027"
+  },
+  {
+    "file": "2027-01-01-jan1ee-signed.jpg",
+    "original_filename": "jan1ee.jpg",
+    "date": "2027-01-01",
+    "modified": "2027-01-01T16:11:58",
+    "date_basis": "explicit drawing batch date; source modification time retained",
+    "width": 2000,
+    "height": 2080,
+    "archive_id": "BJS-20270101-040",
+    "selected": false,
+    "sha256": "8687cd128f176b867b0b4b5b85517c066621e26056721760944f9832cc6398ba",
+    "original_width": 2000,
+    "original_height": 2000,
+    "edition": "BJS-Helvetica-v2",
+    "edition_sha256": "568ed05bb30f8ab9f04017d64c682e9213c8bbbcb8956b1b1a98e8d4f065078e",
+    "source_file": "2027-01-01-jan1ee.jpg",
+    "edition_title": "jan1ee 2027"
+  },
+  {
+    "file": "2027-01-01-jan1ff-signed.jpg",
+    "original_filename": "jan1ff.jpg",
+    "date": "2027-01-01",
+    "modified": "2027-01-01T16:11:58",
+    "date_basis": "explicit drawing batch date; source modification time retained",
+    "width": 2000,
+    "height": 2080,
+    "archive_id": "BJS-20270101-041",
+    "selected": false,
+    "sha256": "ca0fd7f05159d9edd1fea51befdf9e3697a0e0e84d22dc3802e0ab5c754d06ab",
+    "original_width": 2000,
+    "original_height": 2000,
+    "edition": "BJS-Helvetica-v2",
+    "edition_sha256": "ee7c2bd57c690cdbcb4e74fe5e8bb6f7fc139f4b0bfc4226b8d8e9b292a937e5",
+    "source_file": "2027-01-01-jan1ff.jpg",
+    "edition_title": "jan1ff 2027"
+  },
+  {
+    "file": "2027-01-01-jan1cc-signed.jpg",
+    "original_filename": "jan1cc.jpg",
+    "date": "2027-01-01",
+    "modified": "2027-01-01T16:12:00",
+    "date_basis": "explicit drawing batch date; source modification time retained",
+    "width": 2000,
+    "height": 2080,
+    "archive_id": "BJS-20270101-042",
+    "selected": false,
+    "sha256": "5c0cb85412974b62b04b13b3321d49094c32b4e53601cb976d8b480fdcb8be10",
+    "original_width": 2000,
+    "original_height": 2000,
+    "edition": "BJS-Helvetica-v2",
+    "edition_sha256": "8b7f1c99ecfeee0bce1f9eaced9f8318533604f4bacda03bd3e6093ae875c1b2",
+    "source_file": "2027-01-01-jan1cc.jpg",
+    "edition_title": "jan1cc 2027"
+  },
+  {
+    "file": "2027-01-01-jan1dd-signed.jpg",
+    "original_filename": "jan1dd.jpg",
+    "date": "2027-01-01",
+    "modified": "2027-01-01T16:12:00",
+    "date_basis": "explicit drawing batch date; source modification time retained",
+    "width": 2000,
+    "height": 2080,
+    "archive_id": "BJS-20270101-043",
+    "selected": false,
+    "sha256": "803db215761786c27dacb2161c5f5bc1db780eb0901fb7bc2f905bf55fbd1549",
+    "original_width": 2000,
+    "original_height": 2000,
+    "edition": "BJS-Helvetica-v2",
+    "edition_sha256": "99dd65cdf785e43795a26794a8e31a7836ce6b43f4bb63a7d938d48bd5067324",
+    "source_file": "2027-01-01-jan1dd.jpg",
+    "edition_title": "jan1dd 2027"
+  },
+  {
+    "file": "2027-01-01-jan1uu-signed.jpg",
+    "original_filename": "jan1uu.jpg",
+    "date": "2027-01-01",
+    "modified": "2027-01-01T16:14:38",
+    "date_basis": "explicit drawing batch date; source modification time retained",
+    "width": 2000,
+    "height": 2080,
+    "archive_id": "BJS-20270101-044",
+    "selected": false,
+    "sha256": "39e1fcd4e5e8e95c00acfd028d7a6b0b7a12a9cf34a83627c68c8795a6f44dae",
+    "original_width": 2000,
+    "original_height": 2000,
+    "edition": "BJS-Helvetica-v2",
+    "edition_sha256": "bca953a093d6a8dcb1eb6bb2cbb0b6179a7de5c4b08e2da6c1b2394c7019c480",
+    "source_file": "2027-01-01-jan1uu.jpg",
+    "edition_title": "jan1uu 2027"
+  },
+  {
+    "file": "2027-01-01-jan1vv-signed.jpg",
+    "original_filename": "jan1vv.jpg",
+    "date": "2027-01-01",
+    "modified": "2027-01-01T16:14:38",
+    "date_basis": "explicit drawing batch date; source modification time retained",
+    "width": 2000,
+    "height": 2080,
+    "archive_id": "BJS-20270101-045",
+    "selected": false,
+    "sha256": "c69835439f969f0ebec4c1fb68c0565293a91ef4165273e1b6ad9ad634f1c923",
+    "original_width": 2000,
+    "original_height": 2000,
+    "edition": "BJS-Helvetica-v2",
+    "edition_sha256": "04de064af5706295f7a70e18237bd41b0262bfb4f04366b2d480ffadc4a0cd5b",
+    "source_file": "2027-01-01-jan1vv.jpg",
+    "edition_title": "jan1vv 2027"
+  },
+  {
+    "file": "2027-01-01-jan1aa-signed.jpg",
+    "original_filename": "jan1aa.jpg",
+    "date": "2027-01-01",
+    "modified": "2027-01-01T16:14:40",
+    "date_basis": "explicit drawing batch date; source modification time retained",
+    "width": 2000,
+    "height": 2080,
+    "archive_id": "BJS-20270101-046",
+    "selected": false,
+    "sha256": "ab1d70ed52926716fd578e6c788679608c3e9013c49c2cf4896946e3d507155b",
+    "original_width": 2000,
+    "original_height": 2000,
+    "edition": "BJS-Helvetica-v2",
+    "edition_sha256": "81c7a7925f394f3436b238587dc66854110f271e33dc4987c53402a847143d26",
+    "source_file": "2027-01-01-jan1aa.jpg",
+    "edition_title": "jan1aa 2027"
+  },
+  {
+    "file": "2027-01-01-jan1bb-signed.jpg",
+    "original_filename": "jan1bb.jpg",
+    "date": "2027-01-01",
+    "modified": "2027-01-01T16:14:40",
+    "date_basis": "explicit drawing batch date; source modification time retained",
+    "width": 2000,
+    "height": 2080,
+    "archive_id": "BJS-20270101-047",
+    "selected": false,
+    "sha256": "cf75040819b61e247cffcdc49678db3857409b8f17e4d2e1ebff8e33a9486c50",
+    "original_width": 2000,
+    "original_height": 2000,
+    "edition": "BJS-Helvetica-v2",
+    "edition_sha256": "71750056b847fe2e10ff95a38b8cf08bd2925c8bf2f78dd7d86848c3cb5ca951",
+    "source_file": "2027-01-01-jan1bb.jpg",
+    "edition_title": "jan1bb 2027"
+  },
+  {
+    "file": "2027-01-01-jan1z-signed.jpg",
+    "original_filename": "jan1z.jpg",
+    "date": "2027-01-01",
+    "modified": "2027-01-01T16:14:42",
+    "date_basis": "explicit drawing batch date; source modification time retained",
+    "width": 2000,
+    "height": 2080,
+    "archive_id": "BJS-20270101-048",
+    "selected": false,
+    "sha256": "585b61c9503db1c06c29e11b4703633c2251acd5d8567ae393739c4e8e5c1b0d",
+    "original_width": 2000,
+    "original_height": 2000,
+    "edition": "BJS-Helvetica-v2",
+    "edition_sha256": "b3d829fcc19b0435fb6d0f9ba1ee13816eb008019d8ba8d49a525c703747d6e6",
+    "source_file": "2027-01-01-jan1z.jpg",
+    "edition_title": "jan1z 2027"
+  },
+  {
+    "file": "2027-01-01-jan1yy-signed.jpg",
+    "original_filename": "jan1yy.jpg",
+    "date": "2027-01-01",
+    "modified": "2027-01-01T16:19:48",
+    "date_basis": "explicit drawing batch date; source modification time retained",
+    "width": 2000,
+    "height": 2080,
+    "archive_id": "BJS-20270101-049",
+    "selected": false,
+    "sha256": "c30df1c1d23006fba0c6216036ac448bcb658769269b2c6aeb4e8173288a56a5",
+    "original_width": 2000,
+    "original_height": 2000,
+    "edition": "BJS-Helvetica-v2",
+    "edition_sha256": "b112c71f8ac1f960e2f02aae6d6535a423068d15ad69368d380224881b03a493",
+    "source_file": "2027-01-01-jan1yy.jpg",
+    "edition_title": "jan1yy 2027"
+  },
+  {
+    "file": "2027-01-01-jan1aaa-signed.jpg",
+    "original_filename": "jan1aaa.jpg",
+    "date": "2027-01-01",
+    "modified": "2027-01-01T16:22:48",
+    "date_basis": "explicit drawing batch date; source modification time retained",
+    "width": 2000,
+    "height": 2080,
+    "archive_id": "BJS-20270101-050",
+    "selected": false,
+    "sha256": "761623064916c8d086390be6514fccd29badf27c487c19583dab7ce2e2b42ff6",
+    "original_width": 2000,
+    "original_height": 2000,
+    "edition": "BJS-Helvetica-v2",
+    "edition_sha256": "93d696221e77b81b31fc917197af950de68a14b3e97d07e9503af8a8a45625bf",
+    "source_file": "2027-01-01-jan1aaa.jpg",
+    "edition_title": "jan1aaa 2027"
+  },
+  {
+    "file": "2027-01-01-jan1xx-signed.jpg",
+    "original_filename": "jan1xx.jpg",
+    "date": "2027-01-01",
+    "modified": "2027-01-01T16:22:50",
+    "date_basis": "explicit drawing batch date; source modification time retained",
+    "width": 2000,
+    "height": 2080,
+    "archive_id": "BJS-20270101-051",
+    "selected": false,
+    "sha256": "b22f503dafd0743a8c296f47e274858eb30879e265de7eec8834cae4b36d1ef6",
+    "original_width": 2000,
+    "original_height": 2000,
+    "edition": "BJS-Helvetica-v2",
+    "edition_sha256": "8396cd532aaefefc511a32b6935186ae03df9e23b749af86e2bab4ee37906095",
+    "source_file": "2027-01-01-jan1xx.jpg",
+    "edition_title": "jan1xx 2027"
+  },
+  {
+    "file": "2027-01-01-jan1zz-signed.jpg",
+    "original_filename": "jan1zz.jpg",
+    "date": "2027-01-01",
+    "modified": "2027-01-01T16:22:50",
+    "date_basis": "explicit drawing batch date; source modification time retained",
+    "width": 2000,
+    "height": 2080,
+    "archive_id": "BJS-20270101-052",
+    "selected": false,
+    "sha256": "ffc1928720b9675fceac4dbcafdc4bc7fee7e58564d4a585d57fe438820ee05c",
+    "original_width": 2000,
+    "original_height": 2000,
+    "edition": "BJS-Helvetica-v2",
+    "edition_sha256": "984338bb9ada565255ec2570163116ad5201f021de7bb0ea8fb117e7de0415f5",
+    "source_file": "2027-01-01-jan1zz.jpg",
+    "edition_title": "jan1zz 2027"
+  },
+  {
+    "file": "2027-01-01-jan1ww-signed.jpg",
+    "original_filename": "jan1ww.jpg",
+    "date": "2027-01-01",
+    "modified": "2027-01-01T16:22:52",
+    "date_basis": "explicit drawing batch date; source modification time retained",
+    "width": 2000,
+    "height": 2080,
+    "archive_id": "BJS-20270101-053",
+    "selected": false,
+    "sha256": "5085c6f0e73a7c49424db8f764a199e4c80f05a40d94f02a089d55023b032953",
+    "original_width": 2000,
+    "original_height": 2000,
+    "edition": "BJS-Helvetica-v2",
+    "edition_sha256": "c7d8b5932fb78164a47ff6c5789a69b3b3c74038ca1a353d3a9ebc952ee1116f",
+    "source_file": "2027-01-01-jan1ww.jpg",
+    "edition_title": "jan1ww 2027"
+  },
+  {
+    "file": "2027-01-01-jan1bbb-signed.jpg",
+    "original_filename": "jan1bbb.jpg",
+    "date": "2027-01-01",
+    "modified": "2027-01-01T16:24:58",
+    "date_basis": "explicit drawing batch date; source modification time retained",
+    "width": 2000,
+    "height": 2080,
+    "archive_id": "BJS-20270101-054",
+    "selected": false,
+    "sha256": "cba46e7e22984ace93e2ff6e119f8f267e292f75cc42d72afa3aa9e52d4d553f",
+    "original_width": 2000,
+    "original_height": 2000,
+    "edition": "BJS-Helvetica-v2",
+    "edition_sha256": "21917aa6393a27ac3e2db2e8654c89ea94c337e6c9d055c3e72284b89200a0a7",
+    "source_file": "2027-01-01-jan1bbb.jpg",
+    "edition_title": "jan1bbb 2027"
+  },
+  {
+    "file": "2027-01-01-jan1ccc-signed.jpg",
+    "original_filename": "jan1ccc.jpg",
+    "date": "2027-01-01",
+    "modified": "2027-01-01T16:27:00",
+    "date_basis": "explicit drawing batch date; source modification time retained",
+    "width": 2000,
+    "height": 2080,
+    "archive_id": "BJS-20270101-055",
+    "selected": false,
+    "sha256": "379febcf8d1fe60a9b820a0aa8e2de6d44838773d59cc08a730b7520573d0216",
+    "original_width": 2000,
+    "original_height": 2000,
+    "edition": "BJS-Helvetica-v2",
+    "edition_sha256": "e54932547a9669a4fb08de8d7b24e21218ced73c309c8467f200172bacf2f4ad",
+    "source_file": "2027-01-01-jan1ccc.jpg",
+    "edition_title": "jan1ccc 2027"
+  },
+  {
+    "file": "2027-01-01-jan1ddd-signed.jpg",
+    "original_filename": "jan1ddd.jpg",
+    "date": "2027-01-01",
+    "modified": "2027-01-01T16:29:24",
+    "date_basis": "explicit drawing batch date; source modification time retained",
+    "width": 2000,
+    "height": 2080,
+    "archive_id": "BJS-20270101-056",
+    "selected": false,
+    "sha256": "18fd3ed3bc7149578936606a254f04cf306fef11c99619158d6fddd3fa782153",
+    "original_width": 2000,
+    "original_height": 2000,
+    "edition": "BJS-Helvetica-v2",
+    "edition_sha256": "a9c31942339ee1011825f459b3334b1e902d41f44222ecfb85f9821bcde8a8e6",
+    "source_file": "2027-01-01-jan1ddd.jpg",
+    "edition_title": "jan1ddd 2027"
+  },
+  {
+    "file": "2027-01-01-jan1eee-signed.jpg",
+    "original_filename": "jan1eee.jpg",
+    "date": "2027-01-01",
+    "modified": "2027-01-01T16:31:30",
+    "date_basis": "explicit drawing batch date; source modification time retained",
+    "width": 2000,
+    "height": 2080,
+    "archive_id": "BJS-20270101-057",
+    "selected": false,
+    "sha256": "d8c59872ae426daa9fac7e1c0c85c00f210b8b451c3516e84eb5fe3524c552eb",
+    "original_width": 2000,
+    "original_height": 2000,
+    "edition": "BJS-Helvetica-v2",
+    "edition_sha256": "a13e9322f07dc358fcdf6ef57979839f31f82f7d808b86ca006c7f438adba2a8",
+    "source_file": "2027-01-01-jan1eee.jpg",
+    "edition_title": "jan1eee 2027"
+  },
+  {
+    "file": "2027-01-01-jan1hhh-signed.jpg",
+    "original_filename": "jan1hhh.jpg",
+    "date": "2027-01-01",
+    "modified": "2027-01-01T16:40:26",
+    "date_basis": "explicit drawing batch date; source modification time retained",
+    "width": 2000,
+    "height": 2080,
+    "archive_id": "BJS-20270101-058",
+    "selected": false,
+    "sha256": "30281003fe355cd855836d1e252a1b1778e05eb4d92cce5c3efecd4992ab7b10",
+    "original_width": 2000,
+    "original_height": 2000,
+    "edition": "BJS-Helvetica-v2",
+    "edition_sha256": "407f8fc92c70f78acc2d4e2c528f17136fd56152c55907ec4333e3a1cfe53948",
+    "source_file": "2027-01-01-jan1hhh.jpg",
+    "edition_title": "jan1hhh 2027"
+  },
+  {
+    "file": "2027-01-01-jan1fff-signed.jpg",
+    "original_filename": "jan1fff.jpg",
+    "date": "2027-01-01",
+    "modified": "2027-01-01T16:40:28",
+    "date_basis": "explicit drawing batch date; source modification time retained",
+    "width": 2000,
+    "height": 2080,
+    "archive_id": "BJS-20270101-059",
+    "selected": false,
+    "sha256": "1d03010c68012ba157faafc0850ff1912a2bbf7168629c9ab526388a9b43a7e3",
+    "original_width": 2000,
+    "original_height": 2000,
+    "edition": "BJS-Helvetica-v2",
+    "edition_sha256": "2a4dd4f5eaff42e72ef209f3afc2c81cd9755485239151b742386a991a7fb595",
+    "source_file": "2027-01-01-jan1fff.jpg",
+    "edition_title": "jan1fff 2027"
+  },
+  {
+    "file": "2027-01-01-jan1ggg-signed.jpg",
+    "original_filename": "jan1ggg.jpg",
+    "date": "2027-01-01",
+    "modified": "2027-01-01T16:40:28",
+    "date_basis": "explicit drawing batch date; source modification time retained",
+    "width": 2000,
+    "height": 2080,
+    "archive_id": "BJS-20270101-060",
+    "selected": false,
+    "sha256": "6632b76270277a328639856199752ef354c9a939fd4cb9981b34914b6c48ec62",
+    "original_width": 2000,
+    "original_height": 2000,
+    "edition": "BJS-Helvetica-v2",
+    "edition_sha256": "6234c3b8acd3aef3f0790c28fe5384beb452df57ca5d66166de99c6ff3718327",
+    "source_file": "2027-01-01-jan1ggg.jpg",
+    "edition_title": "jan1ggg 2027"
+  },
+  {
+    "file": "2027-01-01-jan1iii-signed.jpg",
+    "original_filename": "jan1iii.jpg",
+    "date": "2027-01-01",
+    "modified": "2027-01-01T16:41:56",
+    "date_basis": "explicit drawing batch date; source modification time retained",
+    "width": 2000,
+    "height": 2080,
+    "archive_id": "BJS-20270101-061",
+    "selected": false,
+    "sha256": "3808dd2dbee6c4f38b6cbc787d0d71378c38e9c23d6a6716e91305fcf3e0ae57",
+    "original_width": 2000,
+    "original_height": 2000,
+    "edition": "BJS-Helvetica-v2",
+    "edition_sha256": "f846183dc0868029de0806bc78402982354adfd191f902b4fad3c172aa6d7d7f",
+    "source_file": "2027-01-01-jan1iii.jpg",
+    "edition_title": "jan1iii 2027"
+  },
+  {
+    "file": "2027-01-01-jan1jjj-signed.jpg",
+    "original_filename": "jan1jjj.jpg",
+    "date": "2027-01-01",
+    "modified": "2027-01-01T16:44:02",
+    "date_basis": "explicit drawing batch date; source modification time retained",
+    "width": 2000,
+    "height": 2080,
+    "archive_id": "BJS-20270101-062",
+    "selected": false,
+    "sha256": "aa7dcb977c865fcb44af15b467cb664b269426f486948589c09388e63a2c1ab0",
+    "original_width": 2000,
+    "original_height": 2000,
+    "edition": "BJS-Helvetica-v2",
+    "edition_sha256": "c1307153d9fe212dcac7aeba1f02e68eb3a7276f445abef0e2455185eb2919b1",
+    "source_file": "2027-01-01-jan1jjj.jpg",
+    "edition_title": "jan1jjj 2027"
+  },
+  {
+    "file": "2027-01-01-jan1kkk-signed.jpg",
+    "original_filename": "jan1kkk.jpg",
+    "date": "2027-01-01",
+    "modified": "2027-01-01T16:44:32",
+    "date_basis": "explicit drawing batch date; source modification time retained",
+    "width": 2000,
+    "height": 2080,
+    "archive_id": "BJS-20270101-063",
+    "selected": false,
+    "sha256": "075276a023f6195e9e6a4767f477aef04bd2e91f5b69e5c8e32b4b6ce41a9185",
+    "original_width": 2000,
+    "original_height": 2000,
+    "edition": "BJS-Helvetica-v2",
+    "edition_sha256": "6a0da69672b76e915a0ef7f4ccf877a976e19bd25987dedc995b1e27ec1b3dd8",
+    "source_file": "2027-01-01-jan1kkk.jpg",
+    "edition_title": "jan1kkk 2027"
+  },
+  {
+    "file": "2027-01-01-jan1nnn-signed.jpg",
+    "original_filename": "jan1nnn.jpg",
+    "date": "2027-01-01",
+    "modified": "2027-01-01T16:47:02",
+    "date_basis": "explicit drawing batch date; source modification time retained",
+    "width": 2000,
+    "height": 2080,
+    "archive_id": "BJS-20270101-064",
+    "selected": false,
+    "sha256": "acc3b93d49ffeb7de72ae171dc2866c73e3b9acd40752bff2d35beb73f918c8a",
+    "original_width": 2000,
+    "original_height": 2000,
+    "edition": "BJS-Helvetica-v2",
+    "edition_sha256": "bb170ea1ffa30f9d42161002c5fbe9004dbc06a5cd39a201ee2220498d58dd2d",
+    "source_file": "2027-01-01-jan1nnn.jpg",
+    "edition_title": "jan1nnn 2027"
+  },
+  {
+    "file": "2027-01-01-jan1ooo-signed.jpg",
+    "original_filename": "jan1ooo.jpg",
+    "date": "2027-01-01",
+    "modified": "2027-01-01T16:47:54",
+    "date_basis": "explicit drawing batch date; source modification time retained",
+    "width": 2000,
+    "height": 2080,
+    "archive_id": "BJS-20270101-065",
+    "selected": false,
+    "sha256": "96caaea21898970822c6f00491424aaa44cf380a9519e34185bf945c9d18c5d2",
+    "original_width": 2000,
+    "original_height": 2000,
+    "edition": "BJS-Helvetica-v2",
+    "edition_sha256": "a314ce60ecb556cd38bc6fa10e6412146f24c4adcb43f698b3d8f3bb684b78c0",
+    "source_file": "2027-01-01-jan1ooo.jpg",
+    "edition_title": "jan1ooo 2027"
+  },
+  {
+    "file": "2027-01-01-jan1ttt-signed.jpg",
+    "original_filename": "jan1ttt.jpg",
+    "date": "2027-01-01",
+    "modified": "2027-01-01T17:00:00",
+    "date_basis": "explicit drawing batch date; source modification time retained",
+    "width": 2000,
+    "height": 2080,
+    "archive_id": "BJS-20270101-066",
+    "selected": false,
+    "sha256": "905ec66255623eb0b691a877b32b214d37b8a8f0300cdc4898f3c89fd898832e",
+    "original_width": 2000,
+    "original_height": 2000,
+    "edition": "BJS-Helvetica-v2",
+    "edition_sha256": "64aa52549807290ed14a8879d0e7efb288152ba225eade33404a538fe64a2ba7",
+    "source_file": "2027-01-01-jan1ttt.jpg",
+    "edition_title": "jan1ttt 2027"
+  },
+  {
+    "file": "2027-01-01-jan1yyy-signed.jpg",
+    "original_filename": "jan1yyy.jpg",
+    "date": "2027-01-01",
+    "modified": "2027-01-01T17:14:06",
+    "date_basis": "explicit drawing batch date; source modification time retained",
+    "width": 2000,
+    "height": 2080,
+    "archive_id": "BJS-20270101-067",
+    "selected": false,
+    "sha256": "b509b9a5ef3d55e95362922bb3e7ad3b1878113425b2ff0f5ea50b8291480b16",
+    "original_width": 2000,
+    "original_height": 2000,
+    "edition": "BJS-Helvetica-v2",
+    "edition_sha256": "f3b9d021bb1a5bc81fc90063e513c773d6ebc8a31c41310bdcdf20dddc701f72",
+    "source_file": "2027-01-01-jan1yyy.jpg",
+    "edition_title": "jan1yyy 2027"
+  },
+  {
+    "file": "2027-01-01-jan1xxx-signed.jpg",
+    "original_filename": "jan1xxx.jpg",
+    "date": "2027-01-01",
+    "modified": "2027-01-01T17:14:08",
+    "date_basis": "explicit drawing batch date; source modification time retained",
+    "width": 2000,
+    "height": 2080,
+    "archive_id": "BJS-20270101-068",
+    "selected": false,
+    "sha256": "7bfed7c08847c13c42e54dd7c24247e46fec20f23636026ba338bab1bf347e26",
+    "original_width": 2000,
+    "original_height": 2000,
+    "edition": "BJS-Helvetica-v2",
+    "edition_sha256": "2ea634e623f1c1ea255be87ea22caab6fbddfddb2bbc01f25644a17dacbb90ea",
+    "source_file": "2027-01-01-jan1xxx.jpg",
+    "edition_title": "jan1xxx 2027"
+  },
+  {
+    "file": "2027-01-01-jan1aaaa-signed.jpg",
+    "original_filename": "jan1aaaa.jpg",
+    "date": "2027-01-01",
+    "modified": "2027-01-01T17:16:46",
+    "date_basis": "explicit drawing batch date; source modification time retained",
+    "width": 2000,
+    "height": 2080,
+    "archive_id": "BJS-20270101-069",
+    "selected": false,
+    "sha256": "fa67ac86206f0de91db9b9afcae4f925aff9f0ac7e738fd3a1e8411e73c777d0",
+    "original_width": 2000,
+    "original_height": 2000,
+    "edition": "BJS-Helvetica-v2",
+    "edition_sha256": "5e1699795bc676f2d62158945179902942428a06f5691e0846edd0aa2550c262",
+    "source_file": "2027-01-01-jan1aaaa.jpg",
+    "edition_title": "jan1aaaa 2027"
+  },
+  {
+    "file": "2027-01-01-jan1zzz-signed.jpg",
+    "original_filename": "jan1zzz.jpg",
+    "date": "2027-01-01",
+    "modified": "2027-01-01T17:16:48",
+    "date_basis": "explicit drawing batch date; source modification time retained",
+    "width": 2000,
+    "height": 2080,
+    "archive_id": "BJS-20270101-070",
+    "selected": false,
+    "sha256": "4193743798b01357527e7efbd09cdb3b800ef305b2d03d2864e7114a27c29783",
+    "original_width": 2000,
+    "original_height": 2000,
+    "edition": "BJS-Helvetica-v2",
+    "edition_sha256": "af228618f3aff04170459d89961662752f92955cdcca2a5ef86cfcdaf234fb12",
+    "source_file": "2027-01-01-jan1zzz.jpg",
+    "edition_title": "jan1zzz 2027"
+  },
+  {
+    "file": "2027-01-01-jan1a4-signed.jpg",
+    "original_filename": "jan1a4.jpg",
+    "date": "2027-01-01",
+    "modified": "2027-01-01T17:21:30",
+    "date_basis": "explicit drawing batch date; source modification time retained",
+    "width": 2000,
+    "height": 2080,
+    "archive_id": "BJS-20270101-071",
+    "selected": false,
+    "sha256": "6f4513ac807cb9bbfc4460bf222fe387a75f51acc9f99641a49af8093602c4eb",
+    "original_width": 2000,
+    "original_height": 2000,
+    "edition": "BJS-Helvetica-v2",
+    "edition_sha256": "16ac3618c476ea23cd3537c18e76d2a662ee5fa74833a5ae7b704cd0798373c0",
+    "source_file": "2027-01-01-jan1a4.jpg",
+    "edition_title": "jan1a4 2027"
+  },
+  {
+    "file": "2027-01-01-jan1c5-signed.jpg",
+    "original_filename": "jan1c5.jpg",
+    "date": "2027-01-01",
+    "modified": "2027-01-01T17:23:58",
+    "date_basis": "explicit drawing batch date; source modification time retained",
+    "width": 2000,
+    "height": 2080,
+    "archive_id": "BJS-20270101-072",
+    "selected": false,
+    "sha256": "686bd18be41fdd9e6d4a9d818095c236cad7e69051f18a8876999c00415cca60",
+    "original_width": 2000,
+    "original_height": 2000,
+    "edition": "BJS-Helvetica-v2",
+    "edition_sha256": "581235967fdd99398bd8bbfc213d1189a3327438e0c379be584ef2d0081481b8",
+    "source_file": "2027-01-01-jan1c5.jpg",
+    "edition_title": "jan1c5 2027"
+  },
+  {
+    "file": "2027-01-01-jan1d5-signed.jpg",
+    "original_filename": "jan1d5.jpg",
+    "date": "2027-01-01",
+    "modified": "2027-01-01T17:27:12",
+    "date_basis": "explicit drawing batch date; source modification time retained",
+    "width": 2000,
+    "height": 2080,
+    "archive_id": "BJS-20270101-073",
+    "selected": false,
+    "sha256": "b4c1d77cede3f709e95374387dca979ac0a9f4908e1da0ea3ae24ed1e829abe2",
+    "original_width": 2000,
+    "original_height": 2000,
+    "edition": "BJS-Helvetica-v2",
+    "edition_sha256": "ba4c868ad72f26c6df854c7c06c8ba1322f0cee1112207d4977998792624b314",
+    "source_file": "2027-01-01-jan1d5.jpg",
+    "edition_title": "jan1d5 2027"
+  },
+  {
+    "file": "2027-01-01-jan1g5-signed.jpg",
+    "original_filename": "jan1g5.jpg",
+    "date": "2027-01-01",
+    "modified": "2027-01-01T17:32:00",
+    "date_basis": "explicit drawing batch date; source modification time retained",
+    "width": 2000,
+    "height": 2080,
+    "archive_id": "BJS-20270101-074",
+    "selected": false,
+    "sha256": "c1462eb27024b29540c8ae711d4be0b828f2c340aec3b557a08db930fda34b89",
+    "original_width": 2000,
+    "original_height": 2000,
+    "edition": "BJS-Helvetica-v2",
+    "edition_sha256": "dc86f726ba6647892b46cf25d7ea81be2e97bafedc61cfd9b6468eefd57b8f4e",
+    "source_file": "2027-01-01-jan1g5.jpg",
+    "edition_title": "jan1g5 2027"
+  },
+  {
+    "file": "2027-01-01-jan1h5-signed.jpg",
+    "original_filename": "jan1h5.jpg",
+    "date": "2027-01-01",
+    "modified": "2027-01-01T17:34:30",
+    "date_basis": "explicit drawing batch date; source modification time retained",
+    "width": 2000,
+    "height": 2080,
+    "archive_id": "BJS-20270101-075",
+    "selected": false,
+    "sha256": "fa1fb366683ffc094596b3f568b5c8b07d86ff1e626f01430bec152bef4ef7bf",
+    "original_width": 2000,
+    "original_height": 2000,
+    "edition": "BJS-Helvetica-v2",
+    "edition_sha256": "4fe7137738446c60cfc848fd40659ef49f03d6899533438c111e4d1c49452344",
+    "source_file": "2027-01-01-jan1h5.jpg",
+    "edition_title": "jan1h5 2027"
+  },
+  {
+    "file": "2027-01-01-jan1i5-signed.jpg",
+    "original_filename": "jan1i5.jpg",
+    "date": "2027-01-01",
+    "modified": "2027-01-01T17:34:30",
+    "date_basis": "explicit drawing batch date; source modification time retained",
+    "width": 2000,
+    "height": 2080,
+    "archive_id": "BJS-20270101-076",
+    "selected": false,
+    "sha256": "ded941d201e8b447a196ad14920a07e28962ecfafe23605f103b13b48c2eeed9",
+    "original_width": 2000,
+    "original_height": 2000,
+    "edition": "BJS-Helvetica-v2",
+    "edition_sha256": "5c8c3fc6a9bb80d6f908b25267795ca81df729c025628b89a56200e4d80a5177",
+    "source_file": "2027-01-01-jan1i5.jpg",
+    "edition_title": "jan1i5 2027"
+  },
+  {
+    "file": "2027-01-01-jan1m5-signed.jpg",
+    "original_filename": "jan1m5.jpg",
+    "date": "2027-01-01",
+    "modified": "2027-01-01T18:32:08",
+    "date_basis": "explicit drawing batch date; source modification time retained",
+    "width": 2000,
+    "height": 2080,
+    "archive_id": "BJS-20270101-077",
+    "selected": false,
+    "sha256": "b2bf8ef83c0519de83dcc2403f682f466f572b4f041b51dbb597cb4c93626c00",
+    "original_width": 2000,
+    "original_height": 2000,
+    "edition": "BJS-Helvetica-v2",
+    "edition_sha256": "e489f34baf580b7121138c3171e5d981a7c8a3ed05b50bc15a4a29a896a350ad",
+    "source_file": "2027-01-01-jan1m5.jpg",
+    "edition_title": "jan1m5 2027"
+  },
+  {
+    "file": "2027-01-01-jan1n5-signed.jpg",
+    "original_filename": "jan1n5.jpg",
+    "date": "2027-01-01",
+    "modified": "2027-01-01T18:32:08",
+    "date_basis": "explicit drawing batch date; source modification time retained",
+    "width": 2000,
+    "height": 2080,
+    "archive_id": "BJS-20270101-078",
+    "selected": false,
+    "sha256": "02d8e27fecd6cb454743adf0d2f99e5095282632b5ceb76e3bcdf56a62b4537f",
+    "original_width": 2000,
+    "original_height": 2000,
+    "edition": "BJS-Helvetica-v2",
+    "edition_sha256": "f44cd6b211c9e285e68ba474b35c44e1481d22c90d37fb0e1e173e02e2797270",
+    "source_file": "2027-01-01-jan1n5.jpg",
+    "edition_title": "jan1n5 2027"
+  },
+  {
+    "file": "2027-01-01-jan1k5-signed.jpg",
+    "original_filename": "jan1k5.jpg",
+    "date": "2027-01-01",
+    "modified": "2027-01-01T18:32:10",
+    "date_basis": "explicit drawing batch date; source modification time retained",
+    "width": 2000,
+    "height": 2080,
+    "archive_id": "BJS-20270101-079",
+    "selected": false,
+    "sha256": "0d942b95ec44250609067093543d7e331ac4b249f917bbd37753f6e569d97a29",
+    "original_width": 2000,
+    "original_height": 2000,
+    "edition": "BJS-Helvetica-v2",
+    "edition_sha256": "d547dc2b8f993bc55fda4a25fc025d03fc4e173e787a2b7411d459a41a5b3ee4",
+    "source_file": "2027-01-01-jan1k5.jpg",
+    "edition_title": "jan1k5 2027"
+  },
+  {
+    "file": "2027-01-01-jan1l5-signed.jpg",
+    "original_filename": "jan1l5.jpg",
+    "date": "2027-01-01",
+    "modified": "2027-01-01T18:32:10",
+    "date_basis": "explicit drawing batch date; source modification time retained",
+    "width": 2000,
+    "height": 2080,
+    "archive_id": "BJS-20270101-080",
+    "selected": false,
+    "sha256": "41090d245032cfd23ab105f01a08eb95ba1c254a2d1674182acd49b6bc39d67e",
+    "original_width": 2000,
+    "original_height": 2000,
+    "edition": "BJS-Helvetica-v2",
+    "edition_sha256": "c032466ded259e0645f58e167ae2ee6d792630faeae200b18c0c193d88f13485",
+    "source_file": "2027-01-01-jan1l5.jpg",
+    "edition_title": "jan1l5 2027"
+  },
+  {
+    "file": "2027-01-01-jan1f5-signed.jpg",
+    "original_filename": "jan1f5.jpg",
+    "date": "2027-01-01",
+    "modified": "2027-01-01T18:32:12",
+    "date_basis": "explicit drawing batch date; source modification time retained",
+    "width": 2000,
+    "height": 2080,
+    "archive_id": "BJS-20270101-081",
+    "selected": false,
+    "sha256": "258b459a59593b86f23e0c4dcd13bd6d979a64368219956c3b70c587d0fe4bda",
+    "original_width": 2000,
+    "original_height": 2000,
+    "edition": "BJS-Helvetica-v2",
+    "edition_sha256": "dc060bbdc97469d7083da567f9958d32120c4b24b409da6f75206f999c31b34e",
+    "source_file": "2027-01-01-jan1f5.jpg",
+    "edition_title": "jan1f5 2027"
+  },
+  {
+    "file": "2027-01-01-jan1j5-signed.jpg",
+    "original_filename": "jan1j5.jpg",
+    "date": "2027-01-01",
+    "modified": "2027-01-01T18:32:12",
+    "date_basis": "explicit drawing batch date; source modification time retained",
+    "width": 2000,
+    "height": 2080,
+    "archive_id": "BJS-20270101-082",
+    "selected": false,
+    "sha256": "39d2f38d3c6ec784ac5947139c956e4aa394c332fe91fecf93cfd09fd43b5f1c",
+    "original_width": 2000,
+    "original_height": 2000,
+    "edition": "BJS-Helvetica-v2",
+    "edition_sha256": "e342a7970295e6ba1c5876652e1dfba477498c278bc140aa17c04fa585155cfb",
+    "source_file": "2027-01-01-jan1j5.jpg",
+    "edition_title": "jan1j5 2027"
+  },
+  {
+    "file": "2027-01-01-jan1b4-signed.jpg",
+    "original_filename": "jan1b4.jpg",
+    "date": "2027-01-01",
+    "modified": "2027-01-01T18:32:14",
+    "date_basis": "explicit drawing batch date; source modification time retained",
+    "width": 2000,
+    "height": 2080,
+    "archive_id": "BJS-20270101-083",
+    "selected": false,
+    "sha256": "308948676ac7b3a41e30c38a490855a7af11d173ddfbb333a79526b57b99b066",
+    "original_width": 2000,
+    "original_height": 2000,
+    "edition": "BJS-Helvetica-v2",
+    "edition_sha256": "115570d20efe00b3d64af97d142dde1c557d099fc3813f0252ac654a613bc7f9",
+    "source_file": "2027-01-01-jan1b4.jpg",
+    "edition_title": "jan1b4 2027"
+  },
+  {
+    "file": "2027-01-01-jan1e5-signed.jpg",
+    "original_filename": "jan1e5.jpg",
+    "date": "2027-01-01",
+    "modified": "2027-01-01T18:32:14",
+    "date_basis": "explicit drawing batch date; source modification time retained",
+    "width": 2000,
+    "height": 2080,
+    "archive_id": "BJS-20270101-084",
+    "selected": false,
+    "sha256": "505ff7e3349da24143e729dd46587fe00c300f1a13147d1ce9443859b67f101c",
+    "original_width": 2000,
+    "original_height": 2000,
+    "edition": "BJS-Helvetica-v2",
+    "edition_sha256": "e94871452bbc1fae171196accf61851ba17bc4c1e7c26a7f2b9cfbcbd8c84ea7",
+    "source_file": "2027-01-01-jan1e5.jpg",
+    "edition_title": "jan1e5 2027"
+  },
+  {
+    "file": "2027-01-01-jan1vvv-signed.jpg",
+    "original_filename": "jan1vvv.jpg",
+    "date": "2027-01-01",
+    "modified": "2027-01-01T18:32:16",
+    "date_basis": "explicit drawing batch date; source modification time retained",
+    "width": 2000,
+    "height": 2080,
+    "archive_id": "BJS-20270101-085",
+    "selected": false,
+    "sha256": "32b30df719fa88b635c7621db61b060f734b5f3b75913232081aa236e03a0ad6",
+    "original_width": 2000,
+    "original_height": 2000,
+    "edition": "BJS-Helvetica-v2",
+    "edition_sha256": "f29c6cbae114e29e3484658dbc81ac7d713e48993d72aaccf9618b9e3b30045e",
+    "source_file": "2027-01-01-jan1vvv.jpg",
+    "edition_title": "jan1vvv 2027"
+  },
+  {
+    "file": "2027-01-01-jan1www-signed.jpg",
+    "original_filename": "jan1www.jpg",
+    "date": "2027-01-01",
+    "modified": "2027-01-01T18:32:16",
+    "date_basis": "explicit drawing batch date; source modification time retained",
+    "width": 2000,
+    "height": 2080,
+    "archive_id": "BJS-20270101-086",
+    "selected": false,
+    "sha256": "08c64eb31d31e6c7943cfcd26c94e2c4e27cae17a481cd29e027cc5031f9a04d",
+    "original_width": 2000,
+    "original_height": 2000,
+    "edition": "BJS-Helvetica-v2",
+    "edition_sha256": "2c98d75ed7c5a0e4a099b0568588881864ad3a8f45f3e102f6d8e761729eadd7",
+    "source_file": "2027-01-01-jan1www.jpg",
+    "edition_title": "jan1www 2027"
+  },
+  {
+    "file": "2027-01-01-jan1o5-signed.jpg",
+    "original_filename": "jan1o5.jpg",
+    "date": "2027-01-01",
+    "modified": "2027-01-01T18:34:08",
+    "date_basis": "explicit drawing batch date; source modification time retained",
+    "width": 2000,
+    "height": 2080,
+    "archive_id": "BJS-20270101-087",
+    "selected": false,
+    "sha256": "d59f619c48ca03240eaafd83946c0be0e1b6227f3581ff9f4edd3f2d224d4f8a",
+    "original_width": 2000,
+    "original_height": 2000,
+    "edition": "BJS-Helvetica-v2",
+    "edition_sha256": "6369ee12348840d20c10ac86d4ff306e855533d47dcbea2074c7f936f1b32f3b",
+    "source_file": "2027-01-01-jan1o5.jpg",
+    "edition_title": "jan1o5 2027"
+  },
+  {
+    "file": "2027-01-01-jan1uuu-signed.jpg",
+    "original_filename": "jan1uuu.jpg",
+    "date": "2027-01-01",
+    "modified": "2027-01-01T18:34:08",
+    "date_basis": "explicit drawing batch date; source modification time retained",
+    "width": 2000,
+    "height": 2080,
+    "archive_id": "BJS-20270101-088",
+    "selected": false,
+    "sha256": "d612db5babe9fe71ea6547fb12ad1e924614a5ef22ca190a61be48a89e9d5b40",
+    "original_width": 2000,
+    "original_height": 2000,
+    "edition": "BJS-Helvetica-v2",
+    "edition_sha256": "28687c53076becb07995f99550b12eab128b5d6d0d6f10f3a31d539c6eadb505",
+    "source_file": "2027-01-01-jan1uuu.jpg",
+    "edition_title": "jan1uuu 2027"
+  },
+  {
+    "file": "2027-01-01-jan1sss-signed.jpg",
+    "original_filename": "jan1sss.jpg",
+    "date": "2027-01-01",
+    "modified": "2027-01-01T18:34:16",
+    "date_basis": "explicit drawing batch date; source modification time retained",
+    "width": 2000,
+    "height": 2080,
+    "archive_id": "BJS-20270101-089",
+    "selected": false,
+    "sha256": "cfa4b9dbe4e6933ab4ffc01a7c25993f4e5939fa75bb8d7d3f32dc76a819b013",
+    "original_width": 2000,
+    "original_height": 2000,
+    "edition": "BJS-Helvetica-v2",
+    "edition_sha256": "9fc12d6878e844fdcb38577daf9d9898f6c64cb99943bfb01ddc1d303d675ed9",
+    "source_file": "2027-01-01-jan1sss.jpg",
+    "edition_title": "jan1sss 2027"
+  },
+  {
+    "file": "2027-01-01-jan1qqq-signed.jpg",
+    "original_filename": "jan1qqq.jpg",
+    "date": "2027-01-01",
+    "modified": "2027-01-01T18:34:18",
+    "date_basis": "explicit drawing batch date; source modification time retained",
+    "width": 2000,
+    "height": 2080,
+    "archive_id": "BJS-20270101-090",
+    "selected": false,
+    "sha256": "8cb67085595633a10ab4e8cd8cbe1e3272f9bc2ca056ef9f60683badc9064415",
+    "original_width": 2000,
+    "original_height": 2000,
+    "edition": "BJS-Helvetica-v2",
+    "edition_sha256": "b2651bb27d8eb4c0b204179c2c0d5d90a574f93f750195c42a2a9463859f4d4b",
+    "source_file": "2027-01-01-jan1qqq.jpg",
+    "edition_title": "jan1qqq 2027"
+  },
+  {
+    "file": "2027-01-01-jan1rrr-signed.jpg",
+    "original_filename": "jan1rrr.jpg",
+    "date": "2027-01-01",
+    "modified": "2027-01-01T18:34:18",
+    "date_basis": "explicit drawing batch date; source modification time retained",
+    "width": 2000,
+    "height": 2080,
+    "archive_id": "BJS-20270101-091",
+    "selected": false,
+    "sha256": "4f0620126c4f081c1467c69b1c0face68c0b8d8452970b31fa13f9e529dd9cf2",
+    "original_width": 2000,
+    "original_height": 2000,
+    "edition": "BJS-Helvetica-v2",
+    "edition_sha256": "158a0c0c0121812d01ba2bf02fe4e302599154cc3abf66766cbfb7df13c87a09",
+    "source_file": "2027-01-01-jan1rrr.jpg",
+    "edition_title": "jan1rrr 2027"
+  },
+  {
+    "file": "2027-01-01-jan1p5-signed.jpg",
+    "original_filename": "jan1p5.jpg",
+    "date": "2027-01-01",
+    "modified": "2027-01-01T18:35:04",
+    "date_basis": "explicit drawing batch date; source modification time retained",
+    "width": 2000,
+    "height": 2080,
+    "archive_id": "BJS-20270101-092",
+    "selected": false,
+    "sha256": "0246894fed5e8f18c003b137be6e1b5a66df8cfdaf78c4c54bf61ba6260666fe",
+    "original_width": 2000,
+    "original_height": 2000,
+    "edition": "BJS-Helvetica-v2",
+    "edition_sha256": "def88cd150a41c46fcaa6090b8cbde7b159006175eb83662470fd37f53db7b57",
+    "source_file": "2027-01-01-jan1p5.jpg",
+    "edition_title": "jan1p5 2027"
+  },
+  {
+    "file": "2027-01-01-jan1ppp-signed.jpg",
+    "original_filename": "jan1ppp.jpg",
+    "date": "2027-01-01",
+    "modified": "2027-01-01T18:35:46",
+    "date_basis": "explicit drawing batch date; source modification time retained",
+    "width": 2000,
+    "height": 2080,
+    "archive_id": "BJS-20270101-093",
+    "selected": false,
+    "sha256": "8d3a20bd91921f2de12fffc7785bbb8379194f0727fbb7bffdf1bcd0720d075e",
+    "original_width": 2000,
+    "original_height": 2000,
+    "edition": "BJS-Helvetica-v2",
+    "edition_sha256": "b5dac52aeb746fefee545e2359c4f57ed379b6c795f2dcb385a35581ef037cfb",
+    "source_file": "2027-01-01-jan1ppp.jpg",
+    "edition_title": "jan1ppp 2027"
+  },
+  {
+    "file": "2027-01-01-jan1mmm-signed.jpg",
+    "original_filename": "jan1mmm.jpg",
+    "date": "2027-01-01",
+    "modified": "2027-01-01T18:35:50",
+    "date_basis": "explicit drawing batch date; source modification time retained",
+    "width": 2000,
+    "height": 2080,
+    "archive_id": "BJS-20270101-094",
+    "selected": false,
+    "sha256": "910357fbec56a259747df8f3d501744c80ff8d01f3c49a560abea3462d52e9e3",
+    "original_width": 2000,
+    "original_height": 2000,
+    "edition": "BJS-Helvetica-v2",
+    "edition_sha256": "785bc18bca5bc2bdd3b9e8e33a6e740ab16b2aff2e19983ee106bdcad3143f8b",
+    "source_file": "2027-01-01-jan1mmm.jpg",
+    "edition_title": "jan1mmm 2027"
+  },
+  {
+    "file": "2027-01-01-jan1q5-signed.jpg",
+    "original_filename": "jan1q5.jpg",
+    "date": "2027-01-01",
+    "modified": "2027-01-01T18:36:40",
+    "date_basis": "explicit drawing batch date; source modification time retained",
+    "width": 2000,
+    "height": 2080,
+    "archive_id": "BJS-20270101-095",
+    "selected": false,
+    "sha256": "5a84bc9cd1b88ccb22e6a12c59f70be5c4fbee726a371f15792f877fc84edd15",
+    "original_width": 2000,
+    "original_height": 2000,
+    "edition": "BJS-Helvetica-v2",
+    "edition_sha256": "91d66258bb7190aaae445126a44c1a83c5787725085a9abdd61948d5c66fbc11",
+    "source_file": "2027-01-01-jan1q5.jpg",
+    "edition_title": "jan1q5 2027"
+  },
+  {
+    "file": "2027-01-01-jan1r5-signed.jpg",
+    "original_filename": "jan1r5.jpg",
+    "date": "2027-01-01",
+    "modified": "2027-01-01T18:37:58",
+    "date_basis": "explicit drawing batch date; source modification time retained",
+    "width": 2000,
+    "height": 2080,
+    "archive_id": "BJS-20270101-096",
+    "selected": false,
+    "sha256": "78ce46d10292b8afe97c6a1aa70a06bf68cfbc39124f30720ae253219127c53e",
+    "original_width": 2000,
+    "original_height": 2000,
+    "edition": "BJS-Helvetica-v2",
+    "edition_sha256": "2e54eade68fac7915bfb872ef38b525d315d7952337da7db252b1cca00507801",
+    "source_file": "2027-01-01-jan1r5.jpg",
+    "edition_title": "jan1r5 2027"
+  },
+  {
+    "file": "2027-01-01-jan1s5-signed.jpg",
+    "original_filename": "jan1s5.jpg",
+    "date": "2027-01-01",
+    "modified": "2027-01-01T18:38:48",
+    "date_basis": "explicit drawing batch date; source modification time retained",
+    "width": 2000,
+    "height": 2080,
+    "archive_id": "BJS-20270101-097",
+    "selected": false,
+    "sha256": "a21f901c4c0a60c09dc3e58e4d20504dd6d2cad9d954e6bcdf1cc286a85ff537",
+    "original_width": 2000,
+    "original_height": 2000,
+    "edition": "BJS-Helvetica-v2",
+    "edition_sha256": "b2bfbabc594bbeac51b231131e728394647e964fd0b9eba110c1cc7b1b7690eb",
+    "source_file": "2027-01-01-jan1s5.jpg",
+    "edition_title": "jan1s5 2027"
+  },
+  {
+    "file": "2027-01-01-jan1tt5-signed.jpg",
+    "original_filename": "jan1tt5.jpg",
+    "date": "2027-01-01",
+    "modified": "2027-01-01T19:32:52",
+    "date_basis": "explicit drawing batch date; source modification time retained",
+    "width": 2000,
+    "height": 2080,
+    "archive_id": "BJS-20270101-098",
+    "selected": false,
+    "sha256": "ac760a326dcf47d0d3940558932012f709302ee55af50d4ecec9138fd5244da2",
+    "original_width": 2000,
+    "original_height": 2000,
+    "edition": "BJS-Helvetica-v2",
+    "edition_sha256": "946ac7a77fca17cc842b941aa94364d2536647ff5e4898980bcfa9ad77a4384e",
+    "source_file": "2027-01-01-jan1tt5.jpg",
+    "edition_title": "jan1tt5 2027"
+  },
+  {
     "file": "2026-12-22-dec22w.jpg",
     "original_filename": "dec22w.jpg",
     "date": "2026-12-22",
     "modified": "2026-12-22T13:08:32",
     "date_basis": "filename month/day; modified year",
     "width": 2000,
-    "height": 2000
+    "height": 2000,
+    "archive_id": "BJS-20261222-001",
+    "selected": true
   },
   {
     "file": "2026-12-22-dec22o.jpg",
@@ -15,7 +1781,9 @@
     "modified": "2026-12-22T12:52:22",
     "date_basis": "filename month/day; modified year",
     "width": 2000,
-    "height": 2000
+    "height": 2000,
+    "archive_id": "BJS-20261222-002",
+    "selected": true
   },
   {
     "file": "2026-12-22-dec22b.jpg",
@@ -24,7 +1792,9 @@
     "modified": "2026-12-22T12:09:10",
     "date_basis": "filename month/day; modified year",
     "width": 2000,
-    "height": 2000
+    "height": 2000,
+    "archive_id": "BJS-20261222-003",
+    "selected": true
   },
   {
     "file": "2026-12-21-dec21ll.jpg",
@@ -33,7 +1803,9 @@
     "modified": "2026-12-21T18:46:16",
     "date_basis": "filename month/day; modified year",
     "width": 2000,
-    "height": 2000
+    "height": 2000,
+    "archive_id": "BJS-20261221-001",
+    "selected": true
   },
   {
     "file": "2026-12-18-dec18qq.jpg",
@@ -42,7 +1814,9 @@
     "modified": "2026-12-18T17:44:26",
     "date_basis": "filename month/day; modified year",
     "width": 2000,
-    "height": 2000
+    "height": 2000,
+    "archive_id": "BJS-20261218-001",
+    "selected": true
   },
   {
     "file": "2026-12-17-dec17aa.jpg",
@@ -51,7 +1825,9 @@
     "modified": "2026-12-17T18:12:44",
     "date_basis": "filename month/day; modified year",
     "width": 2000,
-    "height": 2000
+    "height": 2000,
+    "archive_id": "BJS-20261217-001",
+    "selected": true
   },
   {
     "file": "2026-12-14-dec14u.jpg",
@@ -60,7 +1836,9 @@
     "modified": "2026-12-14T17:09:52",
     "date_basis": "filename month/day; modified year",
     "width": 2000,
-    "height": 2000
+    "height": 2000,
+    "archive_id": "BJS-20261214-001",
+    "selected": true
   },
   {
     "file": "2026-12-14-dec14bb.jpg",
@@ -69,7 +1847,9 @@
     "modified": "2026-12-14T17:53:46",
     "date_basis": "filename month/day; modified year",
     "width": 2000,
-    "height": 2000
+    "height": 2000,
+    "archive_id": "BJS-20261214-002",
+    "selected": true
   },
   {
     "file": "2026-12-13-dec13pp.jpg",
@@ -78,7 +1858,9 @@
     "modified": "2026-12-13T12:07:00",
     "date_basis": "filename month/day; modified year",
     "width": 2000,
-    "height": 2000
+    "height": 2000,
+    "archive_id": "BJS-20261213-001",
+    "selected": true
   },
   {
     "file": "2026-12-13-dec13iii.jpg",
@@ -87,7 +1869,9 @@
     "modified": "2026-12-13T12:36:20",
     "date_basis": "filename month/day; modified year",
     "width": 2000,
-    "height": 2000
+    "height": 2000,
+    "archive_id": "BJS-20261213-002",
+    "selected": true
   },
   {
     "file": "2026-12-12-dec12z.jpg",
@@ -96,7 +1880,9 @@
     "modified": "2026-12-12T16:54:26",
     "date_basis": "filename month/day; modified year",
     "width": 2000,
-    "height": 2000
+    "height": 2000,
+    "archive_id": "BJS-20261212-001",
+    "selected": true
   },
   {
     "file": "2026-12-12-dec12r.jpg",
@@ -105,7 +1891,9 @@
     "modified": "2026-12-12T11:04:48",
     "date_basis": "filename month/day; modified year",
     "width": 2000,
-    "height": 2000
+    "height": 2000,
+    "archive_id": "BJS-20261212-002",
+    "selected": true
   },
   {
     "file": "2026-12-12-dec12g.jpg",
@@ -114,7 +1902,9 @@
     "modified": "2026-12-12T09:46:12",
     "date_basis": "filename month/day; modified year",
     "width": 2000,
-    "height": 2000
+    "height": 2000,
+    "archive_id": "BJS-20261212-003",
+    "selected": true
   },
   {
     "file": "2026-12-07-dec7b.jpg",
@@ -123,7 +1913,9 @@
     "modified": "2026-12-07T15:26:50",
     "date_basis": "filename month/day; modified year",
     "width": 2000,
-    "height": 2000
+    "height": 2000,
+    "archive_id": "BJS-20261207-001",
+    "selected": true
   },
   {
     "file": "2026-12-07-dec7a.jpg",
@@ -132,7 +1924,9 @@
     "modified": "2026-12-07T15:26:50",
     "date_basis": "filename month/day; modified year",
     "width": 2000,
-    "height": 2000
+    "height": 2000,
+    "archive_id": "BJS-20261207-002",
+    "selected": true
   },
   {
     "file": "2026-12-06-dec6i.jpg",
@@ -141,7 +1935,9 @@
     "modified": "2026-12-06T11:56:42",
     "date_basis": "filename month/day; modified year",
     "width": 2000,
-    "height": 2000
+    "height": 2000,
+    "archive_id": "BJS-20261206-001",
+    "selected": true
   },
   {
     "file": "2026-12-06-dec6bb.jpg",
@@ -150,7 +1946,9 @@
     "modified": "2026-12-06T12:14:18",
     "date_basis": "filename month/day; modified year",
     "width": 2000,
-    "height": 2000
+    "height": 2000,
+    "archive_id": "BJS-20261206-002",
+    "selected": true
   },
   {
     "file": "2026-12-05-dec5xx.jpg",
@@ -159,7 +1957,9 @@
     "modified": "2026-12-06T12:04:24",
     "date_basis": "filename month/day; modified year",
     "width": 2000,
-    "height": 2000
+    "height": 2000,
+    "archive_id": "BJS-20261205-001",
+    "selected": true
   },
   {
     "file": "2026-12-05-dec5j.jpg",
@@ -168,7 +1968,9 @@
     "modified": "2026-12-05T15:29:16",
     "date_basis": "filename month/day; modified year",
     "width": 2000,
-    "height": 2000
+    "height": 2000,
+    "archive_id": "BJS-20261205-002",
+    "selected": true
   },
   {
     "file": "2026-12-03-dec3l.jpg",
@@ -177,7 +1979,9 @@
     "modified": "2026-12-03T18:04:26",
     "date_basis": "filename month/day; modified year",
     "width": 2000,
-    "height": 2000
+    "height": 2000,
+    "archive_id": "BJS-20261203-001",
+    "selected": true
   },
   {
     "file": "2026-12-01-dec1r.jpg",
@@ -186,7 +1990,9 @@
     "modified": "2026-12-01T10:29:18",
     "date_basis": "filename month/day; modified year",
     "width": 2000,
-    "height": 2000
+    "height": 2000,
+    "archive_id": "BJS-20261201-001",
+    "selected": true
   },
   {
     "file": "2026-11-24-nov24h.jpg",
@@ -195,7 +2001,9 @@
     "modified": "2026-11-24T14:18:28",
     "date_basis": "filename month/day; modified year",
     "width": 2000,
-    "height": 2000
+    "height": 2000,
+    "archive_id": "BJS-20261124-001",
+    "selected": true
   },
   {
     "file": "2026-11-23-nov23yy.jpg",
@@ -204,7 +2012,9 @@
     "modified": "2026-11-24T14:47:12",
     "date_basis": "filename month/day; modified year",
     "width": 2000,
-    "height": 2000
+    "height": 2000,
+    "archive_id": "BJS-20261123-001",
+    "selected": true
   },
   {
     "file": "2026-11-23-nov23pp.jpg",
@@ -213,7 +2023,9 @@
     "modified": "2026-11-23T20:19:54",
     "date_basis": "filename month/day; modified year",
     "width": 2000,
-    "height": 2000
+    "height": 2000,
+    "archive_id": "BJS-20261123-002",
+    "selected": true
   },
   {
     "file": "2026-11-23-n-ov23bb.jpg",
@@ -222,7 +2034,9 @@
     "modified": "2026-11-23T20:03:00",
     "date_basis": "filename month/day; modified year",
     "width": 2000,
-    "height": 2000
+    "height": 2000,
+    "archive_id": "BJS-20261123-003",
+    "selected": true
   },
   {
     "file": "2026-11-08-nov8dd.jpg",
@@ -231,7 +2045,9 @@
     "modified": "2026-11-08T15:09:04",
     "date_basis": "filename month/day; modified year",
     "width": 2000,
-    "height": 2000
+    "height": 2000,
+    "archive_id": "BJS-20261108-001",
+    "selected": true
   },
   {
     "file": "2026-11-03-nov3s.jpg",
@@ -240,7 +2056,9 @@
     "modified": "2026-11-03T18:30:40",
     "date_basis": "filename month/day; modified year",
     "width": 2000,
-    "height": 2000
+    "height": 2000,
+    "archive_id": "BJS-20261103-001",
+    "selected": true
   },
   {
     "file": "2026-11-02-nov2r.jpg",
@@ -249,7 +2067,9 @@
     "modified": "2026-11-02T19:42:36",
     "date_basis": "filename month/day; modified year",
     "width": 2000,
-    "height": 2000
+    "height": 2000,
+    "archive_id": "BJS-20261102-001",
+    "selected": true
   },
   {
     "file": "2026-10-31-oct31o.jpg",
@@ -258,7 +2078,9 @@
     "modified": "2026-10-31T13:43:50",
     "date_basis": "filename month/day; modified year",
     "width": 2000,
-    "height": 2000
+    "height": 2000,
+    "archive_id": "BJS-20261031-001",
+    "selected": true
   },
   {
     "file": "2026-10-27-oct27.jpg",
@@ -267,7 +2089,9 @@
     "modified": "2026-10-27T20:54:08",
     "date_basis": "filename month/day; modified year",
     "width": 2000,
-    "height": 2000
+    "height": 2000,
+    "archive_id": "BJS-20261027-001",
+    "selected": true
   },
   {
     "file": "2026-10-10-oct10t.jpg",
@@ -276,7 +2100,9 @@
     "modified": "2026-10-10T14:21:48",
     "date_basis": "filename month/day; modified year",
     "width": 2000,
-    "height": 2000
+    "height": 2000,
+    "archive_id": "BJS-20261010-001",
+    "selected": true
   },
   {
     "file": "2026-10-10-oct10q.jpg",
@@ -285,7 +2111,9 @@
     "modified": "2026-10-10T13:49:42",
     "date_basis": "filename month/day; modified year",
     "width": 2000,
-    "height": 2000
+    "height": 2000,
+    "archive_id": "BJS-20261010-002",
+    "selected": true
   },
   {
     "file": "2026-10-10-oct10l.jpg",
@@ -294,7 +2122,9 @@
     "modified": "2026-10-10T13:00:56",
     "date_basis": "filename month/day; modified year",
     "width": 2000,
-    "height": 2000
+    "height": 2000,
+    "archive_id": "BJS-20261010-003",
+    "selected": true
   },
   {
     "file": "2026-10-10-oct10hh.jpg",
@@ -303,7 +2133,9 @@
     "modified": "2026-10-10T20:26:44",
     "date_basis": "filename month/day; modified year",
     "width": 2000,
-    "height": 2000
+    "height": 2000,
+    "archive_id": "BJS-20261010-004",
+    "selected": true
   },
   {
     "file": "2026-10-10-oct10c.jpg",
@@ -312,7 +2144,9 @@
     "modified": "2026-10-10T13:00:58",
     "date_basis": "filename month/day; modified year",
     "width": 2000,
-    "height": 2000
+    "height": 2000,
+    "archive_id": "BJS-20261010-005",
+    "selected": true
   },
   {
     "file": "2026-10-09-oct9y.jpg",
@@ -321,7 +2155,9 @@
     "modified": "2026-10-09T18:06:20",
     "date_basis": "filename month/day; modified year",
     "width": 2000,
-    "height": 2000
+    "height": 2000,
+    "archive_id": "BJS-20261009-001",
+    "selected": true
   },
   {
     "file": "2026-10-01-oct1f.jpg",
@@ -330,7 +2166,9 @@
     "modified": "2026-10-01T00:08:54",
     "date_basis": "filename month/day; modified year",
     "width": 2000,
-    "height": 2000
+    "height": 2000,
+    "archive_id": "BJS-20261001-001",
+    "selected": true
   },
   {
     "file": "2026-09-26-sep26z.jpg",
@@ -339,7 +2177,9 @@
     "modified": "2026-09-26T11:54:46",
     "date_basis": "filename month/day; modified year",
     "width": 2000,
-    "height": 2000
+    "height": 2000,
+    "archive_id": "BJS-20260926-001",
+    "selected": true
   },
   {
     "file": "2026-09-25-sep25y.jpg",
@@ -348,7 +2188,9 @@
     "modified": "2026-09-25T12:47:58",
     "date_basis": "filename month/day; modified year",
     "width": 2000,
-    "height": 2000
+    "height": 2000,
+    "archive_id": "BJS-20260925-001",
+    "selected": true
   },
   {
     "file": "2026-09-25-sep25w.jpg",
@@ -357,7 +2199,9 @@
     "modified": "2026-09-25T12:46:26",
     "date_basis": "filename month/day; modified year",
     "width": 2000,
-    "height": 2000
+    "height": 2000,
+    "archive_id": "BJS-20260925-002",
+    "selected": true
   },
   {
     "file": "2026-09-25-sep25u.jpg",
@@ -366,7 +2210,9 @@
     "modified": "2026-09-25T12:44:58",
     "date_basis": "filename month/day; modified year",
     "width": 2000,
-    "height": 2000
+    "height": 2000,
+    "archive_id": "BJS-20260925-003",
+    "selected": true
   },
   {
     "file": "2026-09-25-sep25s.jpg",
@@ -375,7 +2221,9 @@
     "modified": "2026-09-25T12:44:14",
     "date_basis": "filename month/day; modified year",
     "width": 2000,
-    "height": 2000
+    "height": 2000,
+    "archive_id": "BJS-20260925-004",
+    "selected": true
   },
   {
     "file": "2026-09-25-sep25m.jpg",
@@ -384,7 +2232,9 @@
     "modified": "2026-09-25T12:21:58",
     "date_basis": "filename month/day; modified year",
     "width": 2000,
-    "height": 2000
+    "height": 2000,
+    "archive_id": "BJS-20260925-005",
+    "selected": true
   },
   {
     "file": "2026-09-24-sep24c.jpg",
@@ -393,7 +2243,9 @@
     "modified": "2026-09-24T13:51:16",
     "date_basis": "filename month/day; modified year",
     "width": 2000,
-    "height": 2000
+    "height": 2000,
+    "archive_id": "BJS-20260924-001",
+    "selected": true
   },
   {
     "file": "2026-09-16-sep16kk.jpg",
@@ -402,7 +2254,9 @@
     "modified": "2026-09-17T11:22:14",
     "date_basis": "filename month/day; modified year",
     "width": 2000,
-    "height": 2000
+    "height": 2000,
+    "archive_id": "BJS-20260916-001",
+    "selected": true
   },
   {
     "file": "2026-09-11-sep11t.jpg",
@@ -411,7 +2265,9 @@
     "modified": "2026-09-11T22:24:32",
     "date_basis": "filename month/day; modified year",
     "width": 2000,
-    "height": 2000
+    "height": 2000,
+    "archive_id": "BJS-20260911-001",
+    "selected": true
   },
   {
     "file": "2026-09-11-sep11q.jpg",
@@ -420,7 +2276,9 @@
     "modified": "2026-09-11T22:24:36",
     "date_basis": "filename month/day; modified year",
     "width": 2000,
-    "height": 2000
+    "height": 2000,
+    "archive_id": "BJS-20260911-002",
+    "selected": true
   },
   {
     "file": "2026-09-11-sep11m.jpg",
@@ -429,7 +2287,9 @@
     "modified": "2026-09-11T22:24:40",
     "date_basis": "filename month/day; modified year",
     "width": 2000,
-    "height": 2000
+    "height": 2000,
+    "archive_id": "BJS-20260911-003",
+    "selected": true
   },
   {
     "file": "2026-09-10-sep10g.jpg",
@@ -438,7 +2298,9 @@
     "modified": "2026-09-10T20:17:14",
     "date_basis": "filename month/day; modified year",
     "width": 2000,
-    "height": 2000
+    "height": 2000,
+    "archive_id": "BJS-20260910-001",
+    "selected": true
   },
   {
     "file": "2026-09-10-sep10f.jpg",
@@ -447,7 +2309,9 @@
     "modified": "2026-09-10T20:08:14",
     "date_basis": "filename month/day; modified year",
     "width": 2000,
-    "height": 2000
+    "height": 2000,
+    "archive_id": "BJS-20260910-002",
+    "selected": true
   },
   {
     "file": "2026-09-10-sep10d.jpg",
@@ -456,7 +2320,9 @@
     "modified": "2026-09-10T10:17:06",
     "date_basis": "filename month/day; modified year",
     "width": 2000,
-    "height": 2000
+    "height": 2000,
+    "archive_id": "BJS-20260910-003",
+    "selected": true
   },
   {
     "file": "2026-09-09-sep9t.jpg",
@@ -465,7 +2331,9 @@
     "modified": "2026-09-09T21:55:42",
     "date_basis": "filename month/day; modified year",
     "width": 2000,
-    "height": 2000
+    "height": 2000,
+    "archive_id": "BJS-20260909-001",
+    "selected": true
   },
   {
     "file": "2026-09-09-sep9o.jpg",
@@ -474,7 +2342,9 @@
     "modified": "2026-09-09T21:51:00",
     "date_basis": "filename month/day; modified year",
     "width": 2000,
-    "height": 2000
+    "height": 2000,
+    "archive_id": "BJS-20260909-002",
+    "selected": true
   },
   {
     "file": "2026-09-09-sep9j.jpg",
@@ -483,7 +2353,9 @@
     "modified": "2026-09-09T21:36:18",
     "date_basis": "filename month/day; modified year",
     "width": 2000,
-    "height": 2000
+    "height": 2000,
+    "archive_id": "BJS-20260909-003",
+    "selected": true
   },
   {
     "file": "2026-09-08-sep8k.jpg",
@@ -492,7 +2364,9 @@
     "modified": "2026-09-09T21:37:46",
     "date_basis": "filename month/day; modified year",
     "width": 2000,
-    "height": 2000
+    "height": 2000,
+    "archive_id": "BJS-20260908-001",
+    "selected": true
   },
   {
     "file": "2026-09-07-sep7z.jpg",
@@ -501,7 +2375,9 @@
     "modified": "2026-09-08T11:34:04",
     "date_basis": "filename month/day; modified year",
     "width": 2000,
-    "height": 2000
+    "height": 2000,
+    "archive_id": "BJS-20260907-001",
+    "selected": true
   },
   {
     "file": "2026-09-03-sep3v.jpg",
@@ -510,7 +2386,9 @@
     "modified": "2026-09-03T15:26:56",
     "date_basis": "filename month/day; modified year",
     "width": 2000,
-    "height": 2000
+    "height": 2000,
+    "archive_id": "BJS-20260903-001",
+    "selected": true
   },
   {
     "file": "2026-09-03-sep3n.jpg",
@@ -519,7 +2397,9 @@
     "modified": "2026-09-03T15:26:48",
     "date_basis": "filename month/day; modified year",
     "width": 2000,
-    "height": 2000
+    "height": 2000,
+    "archive_id": "BJS-20260903-002",
+    "selected": true
   },
   {
     "file": "2026-08-17-aug17bb.jpg",
@@ -528,7 +2408,9 @@
     "modified": "2026-08-17T21:25:02",
     "date_basis": "filename month/day; modified year",
     "width": 2000,
-    "height": 2000
+    "height": 2000,
+    "archive_id": "BJS-20260817-001",
+    "selected": true
   },
   {
     "file": "2026-08-16-aug16v.jpg",
@@ -537,7 +2419,9 @@
     "modified": "2026-08-17T21:20:26",
     "date_basis": "filename month/day; modified year",
     "width": 2000,
-    "height": 2000
+    "height": 2000,
+    "archive_id": "BJS-20260816-001",
+    "selected": true
   },
   {
     "file": "2026-08-16-aug16ddd.jpg",
@@ -546,7 +2430,9 @@
     "modified": "2026-08-16T21:34:48",
     "date_basis": "filename month/day; modified year",
     "width": 2000,
-    "height": 2000
+    "height": 2000,
+    "archive_id": "BJS-20260816-002",
+    "selected": true
   },
   {
     "file": "2026-08-13-aug13hh.jpg",
@@ -555,7 +2441,9 @@
     "modified": "2026-08-13T21:20:30",
     "date_basis": "filename month/day; modified year",
     "width": 2000,
-    "height": 2000
+    "height": 2000,
+    "archive_id": "BJS-20260813-001",
+    "selected": true
   },
   {
     "file": "2026-08-13-aug13f.jpg",
@@ -564,7 +2452,9 @@
     "modified": "2026-08-13T14:56:52",
     "date_basis": "filename month/day; modified year",
     "width": 2000,
-    "height": 2000
+    "height": 2000,
+    "archive_id": "BJS-20260813-002",
+    "selected": true
   },
   {
     "file": "2026-08-13-aug13e.jpg",
@@ -573,7 +2463,9 @@
     "modified": "2026-08-13T12:42:16",
     "date_basis": "filename month/day; modified year",
     "width": 2000,
-    "height": 2000
+    "height": 2000,
+    "archive_id": "BJS-20260813-003",
+    "selected": true
   },
   {
     "file": "2026-08-09-aug9y.jpg",
@@ -582,7 +2474,9 @@
     "modified": "2026-08-09T13:17:52",
     "date_basis": "filename month/day; modified year",
     "width": 2000,
-    "height": 2000
+    "height": 2000,
+    "archive_id": "BJS-20260809-001",
+    "selected": true
   },
   {
     "file": "2026-08-09-aug9m.jpg",
@@ -591,7 +2485,9 @@
     "modified": "2026-08-09T13:11:02",
     "date_basis": "filename month/day; modified year",
     "width": 2000,
-    "height": 2000
+    "height": 2000,
+    "archive_id": "BJS-20260809-002",
+    "selected": true
   },
   {
     "file": "2026-08-09-aug9ee.jpg",
@@ -600,7 +2496,9 @@
     "modified": "2026-08-16T17:08:22",
     "date_basis": "filename month/day; modified year",
     "width": 2000,
-    "height": 2000
+    "height": 2000,
+    "archive_id": "BJS-20260809-003",
+    "selected": true
   },
   {
     "file": "2026-08-07-aug7hhh.jpg",
@@ -609,7 +2507,9 @@
     "modified": "2026-08-07T23:33:40",
     "date_basis": "filename month/day; modified year",
     "width": 2000,
-    "height": 2000
+    "height": 2000,
+    "archive_id": "BJS-20260807-001",
+    "selected": true
   },
   {
     "file": "2026-07-21-july21d.jpg",
@@ -618,7 +2518,9 @@
     "modified": "2026-07-21T14:32:42",
     "date_basis": "filename month/day; modified year",
     "width": 2000,
-    "height": 2000
+    "height": 2000,
+    "archive_id": "BJS-20260721-001",
+    "selected": true
   },
   {
     "file": "2026-07-16-july16pp.jpg",
@@ -627,7 +2529,9 @@
     "modified": "2026-07-16T08:35:20",
     "date_basis": "filename month/day; modified year",
     "width": 2000,
-    "height": 2000
+    "height": 2000,
+    "archive_id": "BJS-20260716-001",
+    "selected": true
   },
   {
     "file": "2026-07-15-july15g.jpg",
@@ -636,7 +2540,9 @@
     "modified": "2026-07-15T09:08:04",
     "date_basis": "filename month/day; modified year",
     "width": 2000,
-    "height": 2000
+    "height": 2000,
+    "archive_id": "BJS-20260715-001",
+    "selected": true
   },
   {
     "file": "2026-07-14-july14m.jpg",
@@ -645,7 +2551,9 @@
     "modified": "2026-07-14T18:01:28",
     "date_basis": "filename month/day; modified year",
     "width": 2000,
-    "height": 2000
+    "height": 2000,
+    "archive_id": "BJS-20260714-001",
+    "selected": true
   },
   {
     "file": "2026-07-01-july1l.jpg",
@@ -654,7 +2562,9 @@
     "modified": "2026-08-07T23:15:30",
     "date_basis": "filename month/day; modified year",
     "width": 2000,
-    "height": 2000
+    "height": 2000,
+    "archive_id": "BJS-20260701-001",
+    "selected": true
   },
   {
     "file": "2026-06-01-june1mm.jpg",
@@ -663,7 +2573,9 @@
     "modified": "2026-06-01T23:41:32",
     "date_basis": "filename month/day; modified year",
     "width": 2000,
-    "height": 2000
+    "height": 2000,
+    "archive_id": "BJS-20260601-001",
+    "selected": true
   },
   {
     "file": "2026-06-01-june1d.jpg",
@@ -672,7 +2584,9 @@
     "modified": "2026-08-31T21:37:24",
     "date_basis": "filename month/day; modified year",
     "width": 2000,
-    "height": 2000
+    "height": 2000,
+    "archive_id": "BJS-20260601-002",
+    "selected": true
   },
   {
     "file": "2026-04-30-april30ff.jpg",
@@ -681,7 +2595,9 @@
     "modified": "2026-04-30T17:02:44",
     "date_basis": "filename month/day; modified year",
     "width": 3000,
-    "height": 2000
+    "height": 2000,
+    "archive_id": "BJS-20260430-001",
+    "selected": true
   },
   {
     "file": "2026-04-30-april30cc.jpg",
@@ -690,7 +2606,9 @@
     "modified": "2026-04-30T13:28:10",
     "date_basis": "filename month/day; modified year",
     "width": 3000,
-    "height": 2000
+    "height": 2000,
+    "archive_id": "BJS-20260430-002",
+    "selected": true
   },
   {
     "file": "2026-04-29-april29j.jpg",
@@ -699,7 +2617,9 @@
     "modified": "2026-04-29T07:36:38",
     "date_basis": "filename month/day; modified year",
     "width": 3000,
-    "height": 2000
+    "height": 2000,
+    "archive_id": "BJS-20260429-001",
+    "selected": true
   },
   {
     "file": "2026-04-29-april29cc.jpg",
@@ -708,7 +2628,9 @@
     "modified": "2026-04-29T17:47:16",
     "date_basis": "filename month/day; modified year",
     "width": 3000,
-    "height": 2000
+    "height": 2000,
+    "archive_id": "BJS-20260429-002",
+    "selected": true
   },
   {
     "file": "2026-04-18-april18a.jpg",
@@ -717,7 +2639,9 @@
     "modified": "2026-04-18T14:39:08",
     "date_basis": "filename month/day; modified year",
     "width": 3000,
-    "height": 2000
+    "height": 2000,
+    "archive_id": "BJS-20260418-001",
+    "selected": true
   },
   {
     "file": "2026-02-21-j.jpg",
@@ -726,7 +2650,9 @@
     "modified": "2026-02-21T08:49:46",
     "date_basis": "modified-date fallback",
     "width": 4000,
-    "height": 3000
+    "height": 3000,
+    "archive_id": "BJS-20260221-001",
+    "selected": true
   },
   {
     "file": "2026-01-31-jan-31m.jpg",
@@ -735,7 +2661,9 @@
     "modified": "2026-01-31T06:54:44",
     "date_basis": "filename month/day; modified year",
     "width": 3000,
-    "height": 3000
+    "height": 3000,
+    "archive_id": "BJS-20260131-001",
+    "selected": true
   },
   {
     "file": "2026-01-03-jan3p.jpg",
@@ -744,7 +2672,9 @@
     "modified": "2026-01-03T08:22:22",
     "date_basis": "filename month/day; modified year",
     "width": 3000,
-    "height": 3000
+    "height": 3000,
+    "archive_id": "BJS-20260103-001",
+    "selected": true
   },
   {
     "file": "2026-01-02-jan2x.jpg",
@@ -753,7 +2683,9 @@
     "modified": "2026-01-02T16:30:22",
     "date_basis": "filename month/day; modified year",
     "width": 3000,
-    "height": 3000
+    "height": 3000,
+    "archive_id": "BJS-20260102-001",
+    "selected": true
   },
   {
     "file": "2026-01-02-jan2o.jpg",
@@ -762,7 +2694,9 @@
     "modified": "2026-01-02T13:48:32",
     "date_basis": "filename month/day; modified year",
     "width": 3000,
-    "height": 3000
+    "height": 3000,
+    "archive_id": "BJS-20260102-002",
+    "selected": true
   },
   {
     "file": "2026-01-02-jan2bb.jpg",
@@ -771,7 +2705,9 @@
     "modified": "2026-01-02T16:59:56",
     "date_basis": "filename month/day; modified year",
     "width": 3000,
-    "height": 3000
+    "height": 3000,
+    "archive_id": "BJS-20260102-003",
+    "selected": true
   },
   {
     "file": "2026-01-02-jan2b.jpg",
@@ -780,7 +2716,9 @@
     "modified": "2026-01-02T02:42:32",
     "date_basis": "filename month/day; modified year",
     "width": 3000,
-    "height": 3000
+    "height": 3000,
+    "archive_id": "BJS-20260102-004",
+    "selected": true
   },
   {
     "file": "2026-01-01-jan1v.jpg",
@@ -789,7 +2727,9 @@
     "modified": "2026-01-01T17:29:10",
     "date_basis": "filename month/day; modified year",
     "width": 3000,
-    "height": 3000
+    "height": 3000,
+    "archive_id": "BJS-20260101-001",
+    "selected": true
   },
   {
     "file": "2026-01-01-jan1g.jpg",
@@ -798,7 +2738,9 @@
     "modified": "2026-01-01T17:23:36",
     "date_basis": "filename month/day; modified year",
     "width": 3000,
-    "height": 3000
+    "height": 3000,
+    "archive_id": "BJS-20260101-002",
+    "selected": true
   },
   {
     "file": "2026-01-01-jan1e.jpg",
@@ -807,7 +2749,9 @@
     "modified": "2026-01-01T04:29:20",
     "date_basis": "filename month/day; modified year",
     "width": 3000,
-    "height": 3000
+    "height": 3000,
+    "archive_id": "BJS-20260101-003",
+    "selected": true
   },
   {
     "file": "2026-01-01-jan1a.jpg",
@@ -816,7 +2760,9 @@
     "modified": "2026-01-01T02:26:24",
     "date_basis": "filename month/day; modified year",
     "width": 3000,
-    "height": 3000
+    "height": 3000,
+    "archive_id": "BJS-20260101-004",
+    "selected": true
   },
   {
     "file": "2025-12-12-dec12d.jpg",
@@ -825,7 +2771,9 @@
     "modified": "2025-12-12T04:19:42",
     "date_basis": "filename month/day; modified year",
     "width": 3000,
-    "height": 3000
+    "height": 3000,
+    "archive_id": "BJS-20251212-001",
+    "selected": true
   },
   {
     "file": "2025-12-10-dec10m.jpg",
@@ -834,7 +2782,9 @@
     "modified": "2025-12-10T05:42:50",
     "date_basis": "filename month/day; modified year",
     "width": 3000,
-    "height": 3000
+    "height": 3000,
+    "archive_id": "BJS-20251210-001",
+    "selected": true
   },
   {
     "file": "2025-12-10-dec10j.jpg",
@@ -843,7 +2793,9 @@
     "modified": "2025-12-10T05:41:16",
     "date_basis": "filename month/day; modified year",
     "width": 3000,
-    "height": 3000
+    "height": 3000,
+    "archive_id": "BJS-20251210-002",
+    "selected": true
   },
   {
     "file": "2025-12-10-dec10b.jpg",
@@ -852,7 +2804,9 @@
     "modified": "2025-12-10T03:32:10",
     "date_basis": "filename month/day; modified year",
     "width": 3000,
-    "height": 3000
+    "height": 3000,
+    "archive_id": "BJS-20251210-003",
+    "selected": true
   },
   {
     "file": "2025-12-07-dec7zzz.jpg",
@@ -861,7 +2815,9 @@
     "modified": "2025-12-09T13:44:44",
     "date_basis": "filename month/day; modified year",
     "width": 3000,
-    "height": 3000
+    "height": 3000,
+    "archive_id": "BJS-20251207-001",
+    "selected": true
   },
   {
     "file": "2025-12-07-dec7u.jpg",
@@ -870,7 +2826,9 @@
     "modified": "2025-12-07T08:40:48",
     "date_basis": "filename month/day; modified year",
     "width": 3000,
-    "height": 3000
+    "height": 3000,
+    "archive_id": "BJS-20251207-002",
+    "selected": true
   },
   {
     "file": "2025-12-07-dec7h.jpg",
@@ -879,7 +2837,9 @@
     "modified": "2026-02-15T14:28:46",
     "date_basis": "filename month/day; inferred previous year",
     "width": 3000,
-    "height": 3000
+    "height": 3000,
+    "archive_id": "BJS-20251207-003",
+    "selected": true
   },
   {
     "file": "2025-12-06-dec6f.jpg",
@@ -888,7 +2848,9 @@
     "modified": "2025-12-07T05:22:24",
     "date_basis": "filename month/day; modified year",
     "width": 3000,
-    "height": 3000
+    "height": 3000,
+    "archive_id": "BJS-20251206-001",
+    "selected": true
   },
   {
     "file": "2025-12-05-dec5b.jpg",
@@ -897,7 +2859,9 @@
     "modified": "2025-12-06T02:00:20",
     "date_basis": "filename month/day; modified year",
     "width": 3000,
-    "height": 3000
+    "height": 3000,
+    "archive_id": "BJS-20251205-001",
+    "selected": true
   },
   {
     "file": "2025-12-04-dec4d.jpg",
@@ -906,7 +2870,9 @@
     "modified": "2025-12-03T18:41:00",
     "date_basis": "filename month/day; modified year",
     "width": 3000,
-    "height": 3000
+    "height": 3000,
+    "archive_id": "BJS-20251204-001",
+    "selected": true
   },
   {
     "file": "2025-12-02-dec2t.jpg",
@@ -915,7 +2881,9 @@
     "modified": "2025-12-02T07:35:50",
     "date_basis": "filename month/day; modified year",
     "width": 3000,
-    "height": 3000
+    "height": 3000,
+    "archive_id": "BJS-20251202-001",
+    "selected": true
   },
   {
     "file": "2025-12-02-dec2o.jpg",
@@ -924,7 +2892,9 @@
     "modified": "2025-12-02T07:32:12",
     "date_basis": "filename month/day; modified year",
     "width": 3000,
-    "height": 3000
+    "height": 3000,
+    "archive_id": "BJS-20251202-002",
+    "selected": true
   },
   {
     "file": "2025-12-02-dec2ii.jpg",
@@ -933,7 +2903,9 @@
     "modified": "2025-12-03T05:59:44",
     "date_basis": "filename month/day; modified year",
     "width": 3000,
-    "height": 3000
+    "height": 3000,
+    "archive_id": "BJS-20251202-003",
+    "selected": true
   },
   {
     "file": "2025-12-01-dec1v.jpg",
@@ -942,7 +2914,9 @@
     "modified": "2025-12-03T17:21:14",
     "date_basis": "filename month/day; modified year",
     "width": 3000,
-    "height": 3000
+    "height": 3000,
+    "archive_id": "BJS-20251201-001",
+    "selected": true
   },
   {
     "file": "2025-12-01-dec1c.jpg",
@@ -951,7 +2925,9 @@
     "modified": "2025-11-30T18:23:24",
     "date_basis": "filename month/day; modified year",
     "width": 3000,
-    "height": 3000
+    "height": 3000,
+    "archive_id": "BJS-20251201-002",
+    "selected": true
   },
   {
     "file": "2025-11-24-nov24w.jpg",
@@ -960,7 +2936,9 @@
     "modified": "2025-11-24T04:10:56",
     "date_basis": "filename month/day; modified year",
     "width": 3000,
-    "height": 3000
+    "height": 3000,
+    "archive_id": "BJS-20251124-001",
+    "selected": true
   },
   {
     "file": "2025-11-24-nov24gg.jpg",
@@ -969,7 +2947,9 @@
     "modified": "2025-11-24T13:19:56",
     "date_basis": "filename month/day; modified year",
     "width": 3000,
-    "height": 3000
+    "height": 3000,
+    "archive_id": "BJS-20251124-002",
+    "selected": true
   },
   {
     "file": "2025-11-19-nov19ss.jpg",
@@ -978,7 +2958,9 @@
     "modified": "2025-11-22T14:54:00",
     "date_basis": "filename month/day; modified year",
     "width": 3000,
-    "height": 3000
+    "height": 3000,
+    "archive_id": "BJS-20251119-001",
+    "selected": true
   },
   {
     "file": "2025-11-14-nov14e.jpg",
@@ -987,7 +2969,9 @@
     "modified": "2025-11-23T07:30:14",
     "date_basis": "filename month/day; modified year",
     "width": 3000,
-    "height": 3000
+    "height": 3000,
+    "archive_id": "BJS-20251114-001",
+    "selected": true
   },
   {
     "file": "2025-11-14-nov14c.jpg",
@@ -996,7 +2980,9 @@
     "modified": "2025-11-23T07:30:08",
     "date_basis": "filename month/day; modified year",
     "width": 3000,
-    "height": 3000
+    "height": 3000,
+    "archive_id": "BJS-20251114-002",
+    "selected": true
   },
   {
     "file": "2025-11-03-nov3ll.jpg",
@@ -1005,7 +2991,9 @@
     "modified": "2025-11-03T12:28:34",
     "date_basis": "filename month/day; modified year",
     "width": 3000,
-    "height": 3000
+    "height": 3000,
+    "archive_id": "BJS-20251103-001",
+    "selected": true
   },
   {
     "file": "2025-11-03-nov3aa.jpg",
@@ -1014,7 +3002,9 @@
     "modified": "2025-11-03T12:09:38",
     "date_basis": "filename month/day; modified year",
     "width": 3000,
-    "height": 3000
+    "height": 3000,
+    "archive_id": "BJS-20251103-002",
+    "selected": true
   },
   {
     "file": "2025-11-02-nov2l.jpg",
@@ -1023,7 +3013,9 @@
     "modified": "2025-11-02T11:34:10",
     "date_basis": "filename month/day; modified year",
     "width": 3000,
-    "height": 3000
+    "height": 3000,
+    "archive_id": "BJS-20251102-001",
+    "selected": true
   },
   {
     "file": "2025-09-01-sep1p.jpg",
@@ -1032,7 +3024,9 @@
     "modified": "2025-09-01T07:10:46",
     "date_basis": "filename month/day; modified year",
     "width": 3000,
-    "height": 3000
+    "height": 3000,
+    "archive_id": "BJS-20250901-001",
+    "selected": true
   },
   {
     "file": "2025-07-09-july9s.jpg",
@@ -1041,7 +3035,9 @@
     "modified": "2025-07-09T09:37:42",
     "date_basis": "filename month/day; modified year",
     "width": 2000,
-    "height": 2000
+    "height": 2000,
+    "archive_id": "BJS-20250709-001",
+    "selected": true
   },
   {
     "file": "2025-07-07-ju-ly7f.jpg",
@@ -1050,7 +3046,9 @@
     "modified": "2025-07-07T16:34:42",
     "date_basis": "filename month/day; modified year",
     "width": 2000,
-    "height": 2000
+    "height": 2000,
+    "archive_id": "BJS-20250707-001",
+    "selected": true
   },
   {
     "file": "2025-07-05-july5b.jpg",
@@ -1059,7 +3057,9 @@
     "modified": "2025-07-05T09:53:48",
     "date_basis": "filename month/day; modified year",
     "width": 2000,
-    "height": 2000
+    "height": 2000,
+    "archive_id": "BJS-20250705-001",
+    "selected": true
   },
   {
     "file": "2025-07-04-july54v.jpg",
@@ -1068,7 +3068,9 @@
     "modified": "2025-07-04T09:32:32",
     "date_basis": "modified-date fallback",
     "width": 2000,
-    "height": 2000
+    "height": 2000,
+    "archive_id": "BJS-20250704-001",
+    "selected": true
   },
   {
     "file": "2025-07-04-july4p.jpg",
@@ -1077,7 +3079,9 @@
     "modified": "2025-07-04T09:14:30",
     "date_basis": "filename month/day; modified year",
     "width": 2000,
-    "height": 2000
+    "height": 2000,
+    "archive_id": "BJS-20250704-002",
+    "selected": true
   },
   {
     "file": "2025-07-04-july4o.jpg",
@@ -1086,7 +3090,9 @@
     "modified": "2025-07-04T09:13:26",
     "date_basis": "filename month/day; modified year",
     "width": 2000,
-    "height": 2000
+    "height": 2000,
+    "archive_id": "BJS-20250704-003",
+    "selected": true
   },
   {
     "file": "2025-07-04-july4n.jpg",
@@ -1095,7 +3101,9 @@
     "modified": "2025-07-04T09:11:58",
     "date_basis": "filename month/day; modified year",
     "width": 2000,
-    "height": 2000
+    "height": 2000,
+    "archive_id": "BJS-20250704-004",
+    "selected": true
   },
   {
     "file": "2025-07-04-july4hh.jpg",
@@ -1104,7 +3112,9 @@
     "modified": "2025-07-04T10:26:02",
     "date_basis": "filename month/day; modified year",
     "width": 2000,
-    "height": 2000
+    "height": 2000,
+    "archive_id": "BJS-20250704-005",
+    "selected": true
   },
   {
     "file": "2025-07-04-july4g.jpg",
@@ -1113,7 +3123,9 @@
     "modified": "2025-07-02T20:30:40",
     "date_basis": "filename month/day; modified year",
     "width": 2000,
-    "height": 2000
+    "height": 2000,
+    "archive_id": "BJS-20250704-006",
+    "selected": true
   },
   {
     "file": "2025-07-04-july4f.jpg",
@@ -1122,7 +3134,9 @@
     "modified": "2025-07-02T20:26:12",
     "date_basis": "filename month/day; modified year",
     "width": 2000,
-    "height": 2000
+    "height": 2000,
+    "archive_id": "BJS-20250704-007",
+    "selected": true
   },
   {
     "file": "2025-07-04-july4dd.jpg",
@@ -1131,7 +3145,9 @@
     "modified": "2025-07-04T10:08:04",
     "date_basis": "filename month/day; modified year",
     "width": 2000,
-    "height": 2000
+    "height": 2000,
+    "archive_id": "BJS-20250704-008",
+    "selected": true
   },
   {
     "file": "2025-07-03-july3a.jpg",
@@ -1140,7 +3156,9 @@
     "modified": "2025-07-02T20:21:20",
     "date_basis": "filename month/day; modified year",
     "width": 2000,
-    "height": 2000
+    "height": 2000,
+    "archive_id": "BJS-20250703-001",
+    "selected": true
   },
   {
     "file": "2025-07-01-july1d.jpg",
@@ -1149,7 +3167,9 @@
     "modified": "2025-07-01T11:06:52",
     "date_basis": "filename month/day; modified year",
     "width": 2000,
-    "height": 2000
+    "height": 2000,
+    "archive_id": "BJS-20250701-001",
+    "selected": true
   },
   {
     "file": "2025-07-01-jule1c.jpg",
@@ -1158,7 +3178,9 @@
     "modified": "2025-07-01T11:01:56",
     "date_basis": "filename month/day; modified year",
     "width": 2000,
-    "height": 2000
+    "height": 2000,
+    "archive_id": "BJS-20250701-002",
+    "selected": true
   },
   {
     "file": "2025-06-07-june7jjj.jpg",
@@ -1167,7 +3189,9 @@
     "modified": "2025-06-08T09:21:44",
     "date_basis": "filename month/day; modified year",
     "width": 3000,
-    "height": 3000
+    "height": 3000,
+    "archive_id": "BJS-20250607-001",
+    "selected": true
   },
   {
     "file": "2025-06-01-june1e.jpg",
@@ -1176,7 +3200,9 @@
     "modified": "2025-06-01T17:45:50",
     "date_basis": "filename month/day; modified year",
     "width": 2000,
-    "height": 2000
+    "height": 2000,
+    "archive_id": "BJS-20250601-001",
+    "selected": true
   },
   {
     "file": "2025-05-19-m-ay19ee.jpg",
@@ -1185,7 +3211,9 @@
     "modified": "2025-05-19T12:13:20",
     "date_basis": "filename month/day; modified year",
     "width": 1000,
-    "height": 1000
+    "height": 1000,
+    "archive_id": "BJS-20250519-001",
+    "selected": true
   },
   {
     "file": "2025-05-16-may16v.jpg",
@@ -1194,7 +3222,9 @@
     "modified": "2025-05-16T00:07:42",
     "date_basis": "filename month/day; modified year",
     "width": 2000,
-    "height": 2000
+    "height": 2000,
+    "archive_id": "BJS-20250516-001",
+    "selected": true
   },
   {
     "file": "2025-05-14-may14ff.jpg",
@@ -1203,7 +3233,9 @@
     "modified": "2025-05-14T23:29:36",
     "date_basis": "filename month/day; modified year",
     "width": 1000,
-    "height": 1000
+    "height": 1000,
+    "archive_id": "BJS-20250514-001",
+    "selected": true
   },
   {
     "file": "2025-05-04-may4h.jpg",
@@ -1212,7 +3244,9 @@
     "modified": "2025-05-04T00:41:52",
     "date_basis": "filename month/day; modified year",
     "width": 1000,
-    "height": 1000
+    "height": 1000,
+    "archive_id": "BJS-20250504-001",
+    "selected": true
   },
   {
     "file": "2025-05-04-may4b.jpg",
@@ -1221,7 +3255,9 @@
     "modified": "2025-05-04T00:24:58",
     "date_basis": "filename month/day; modified year",
     "width": 2000,
-    "height": 2000
+    "height": 2000,
+    "archive_id": "BJS-20250504-002",
+    "selected": true
   },
   {
     "file": "2025-05-04-mat4p24s.jpg",
@@ -1230,7 +3266,9 @@
     "modified": "2025-05-04T23:44:14",
     "date_basis": "modified-date fallback",
     "width": 2000,
-    "height": 2000
+    "height": 2000,
+    "archive_id": "BJS-20250504-003",
+    "selected": true
   },
   {
     "file": "2025-05-03-may3z.jpg",
@@ -1239,7 +3277,9 @@
     "modified": "2025-05-03T16:09:48",
     "date_basis": "filename month/day; modified year",
     "width": 2000,
-    "height": 2000
+    "height": 2000,
+    "archive_id": "BJS-20250503-001",
+    "selected": true
   },
   {
     "file": "2025-05-03-may3w.jpg",
@@ -1248,7 +3288,9 @@
     "modified": "2025-05-03T16:07:56",
     "date_basis": "filename month/day; modified year",
     "width": 2000,
-    "height": 2000
+    "height": 2000,
+    "archive_id": "BJS-20250503-002",
+    "selected": true
   },
   {
     "file": "2025-05-03-may3s.jpg",
@@ -1257,7 +3299,9 @@
     "modified": "2025-05-03T16:03:58",
     "date_basis": "filename month/day; modified year",
     "width": 2000,
-    "height": 1000
+    "height": 1000,
+    "archive_id": "BJS-20250503-003",
+    "selected": true
   },
   {
     "file": "2025-05-03-may3pp.jpg",
@@ -1266,7 +3310,9 @@
     "modified": "2025-05-03T23:22:50",
     "date_basis": "filename month/day; modified year",
     "width": 1500,
-    "height": 1000
+    "height": 1000,
+    "archive_id": "BJS-20250503-004",
+    "selected": true
   },
   {
     "file": "2025-05-03-may3n.jpg",
@@ -1275,7 +3321,9 @@
     "modified": "2025-05-03T15:58:04",
     "date_basis": "filename month/day; modified year",
     "width": 1000,
-    "height": 1000
+    "height": 1000,
+    "archive_id": "BJS-20250503-005",
+    "selected": true
   },
   {
     "file": "2025-05-03-may3k.jpg",
@@ -1284,7 +3332,9 @@
     "modified": "2025-05-03T15:55:24",
     "date_basis": "filename month/day; modified year",
     "width": 2000,
-    "height": 2000
+    "height": 2000,
+    "archive_id": "BJS-20250503-006",
+    "selected": true
   },
   {
     "file": "2025-04-21-april21o.jpg",
@@ -1293,7 +3343,9 @@
     "modified": "2025-04-21T22:57:52",
     "date_basis": "filename month/day; modified year",
     "width": 1000,
-    "height": 1000
+    "height": 1000,
+    "archive_id": "BJS-20250421-001",
+    "selected": true
   },
   {
     "file": "2025-04-20-april20d.jpg",
@@ -1302,7 +3354,9 @@
     "modified": "2025-04-21T16:57:02",
     "date_basis": "filename month/day; modified year",
     "width": 1000,
-    "height": 1000
+    "height": 1000,
+    "archive_id": "BJS-20250420-001",
+    "selected": true
   },
   {
     "file": "2025-04-13-april13n.jpg",
@@ -1311,7 +3365,9 @@
     "modified": "2025-04-13T17:34:48",
     "date_basis": "filename month/day; modified year",
     "width": 1000,
-    "height": 1000
+    "height": 1000,
+    "archive_id": "BJS-20250413-001",
+    "selected": true
   },
   {
     "file": "2025-04-10-april10e.jpg",
@@ -1320,7 +3376,9 @@
     "modified": "2025-04-13T17:43:10",
     "date_basis": "filename month/day; modified year",
     "width": 1000,
-    "height": 1000
+    "height": 1000,
+    "archive_id": "BJS-20250410-001",
+    "selected": true
   },
   {
     "file": "2024-12-03-dec3j.jpg",
@@ -1329,7 +3387,9 @@
     "modified": "2024-12-03T00:49:54",
     "date_basis": "filename month/day; modified year",
     "width": 1500,
-    "height": 1500
+    "height": 1500,
+    "archive_id": "BJS-20241203-001",
+    "selected": true
   },
   {
     "file": "2024-12-03-dec3b.jpg",
@@ -1338,7 +3398,9 @@
     "modified": "2024-12-03T00:22:02",
     "date_basis": "filename month/day; modified year",
     "width": 1500,
-    "height": 1500
+    "height": 1500,
+    "archive_id": "BJS-20241203-002",
+    "selected": true
   },
   {
     "file": "2024-12-01-dec1dd.jpg",
@@ -1347,7 +3409,9 @@
     "modified": "2024-12-01T23:20:50",
     "date_basis": "filename month/day; modified year",
     "width": 1500,
-    "height": 1500
+    "height": 1500,
+    "archive_id": "BJS-20241201-001",
+    "selected": true
   },
   {
     "file": "2024-11-03-nov3h.jpg",
@@ -1356,7 +3420,9 @@
     "modified": "2024-11-03T16:38:48",
     "date_basis": "filename month/day; modified year",
     "width": 3000,
-    "height": 2000
+    "height": 2000,
+    "archive_id": "BJS-20241103-001",
+    "selected": true
   },
   {
     "file": "2024-08-02-aug2q.jpg",
@@ -1365,7 +3431,9 @@
     "modified": "2024-08-03T00:29:32",
     "date_basis": "filename month/day; modified year",
     "width": 2000,
-    "height": 2000
+    "height": 2000,
+    "archive_id": "BJS-20240802-001",
+    "selected": true
   },
   {
     "file": "2024-08-01-aug1w.jpg",
@@ -1374,7 +3442,9 @@
     "modified": "2024-08-02T04:54:18",
     "date_basis": "filename month/day; modified year",
     "width": 2000,
-    "height": 2000
+    "height": 2000,
+    "archive_id": "BJS-20240801-001",
+    "selected": true
   },
   {
     "file": "2024-08-01-aug1b.jpg",
@@ -1383,6 +3453,8 @@
     "modified": "2024-08-02T04:11:18",
     "date_basis": "filename month/day; modified year",
     "width": 2000,
-    "height": 2000
+    "height": 2000,
+    "archive_id": "BJS-20240801-002",
+    "selected": true
   }
 ]
