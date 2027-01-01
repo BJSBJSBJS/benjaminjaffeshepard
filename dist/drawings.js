@@ -18,7 +18,7 @@
     return node;
   }
   function link(label, href, cls) { const a=el('a',cls,label); a.href=href; return a; }
-  function count(rows) { return rows.length + (rows.length === 1 ? ' drawing' : ' drawings'); }
+  function count(rows) { return rows.length + (rows.length === 1 ? ' painting' : ' paintings'); }
   function title(row) { return row.title || row.original_filename.replace(/\.[^.]+$/, '') + ' ' + row.date.slice(0,4); }
   function assetURL(row) {
     // When reviewing the update ZIP locally, earlier works remain on the existing public repository.
@@ -32,9 +32,9 @@
       const fig = el('figure','drawing'); fig.id = row.archive_id;
       const label = title(row);
       const artwork = link('', assetURL(row), 'art');
-      artwork.setAttribute('aria-label','View drawing: ' + label);
+      artwork.setAttribute('aria-label','View painting: ' + label);
       const img = el('img');
-      img.src = assetURL(row); img.alt = 'Digital drawing — ' + label;
+      img.src = assetURL(row); img.alt = 'Digital painting — ' + label;
       img.width = row.width; img.height = row.height;
       img.loading = i === 0 ? 'eager' : 'lazy'; img.decoding = 'async';
       artwork.append(img);
@@ -76,7 +76,7 @@
     section.append(header,gallery(rows)); content.append(section);
   }
   function displayArchive() {
-    content.append(heading('Drawing Archive',count(catalogue)+' · '+days.length+' dates'));
+    content.append(heading('Painting Archive',count(catalogue)+' · '+days.length+' dates'));
     const years = [...new Set(days.map(d => d.slice(0,4)))];
     const yearNav = el('nav','years archive-years'); yearNav.setAttribute('aria-label','Archive years');
     const index = el('div','archive-index');
@@ -104,7 +104,7 @@
   const active = document.querySelector(view === 'archive' ? '#archive-link' : view === 'today' ? '#today-tab' : '#selection-tab');
   active.setAttribute('aria-current','page');
   content.replaceChildren();
-  if (!catalogue.length) { content.append(el('p','archive-note','No drawings have been catalogued yet.')); return; }
+  if (!catalogue.length) { content.append(el('p','archive-note','No paintings have been catalogued yet.')); return; }
   if (view === 'today') {
     displayDay(today,false);
   } else if (view === 'archive') {
@@ -113,7 +113,7 @@
   } else {
     const rows = catalogue.filter(row => row.selected && row.date !== today);
     const years = [...new Set(rows.map(r => r.date.slice(0,4)))].sort().reverse();
-    const nav = el('nav','years selection-years'); nav.setAttribute('aria-label','Selection years');
+    const nav = el('nav','years selection-years'); nav.setAttribute('aria-label','Past painting years');
     years.forEach(year => nav.append(link(year,'#y'+year)));
     content.append(nav);
     for(const year of years) {
@@ -121,7 +121,7 @@
       section.append(el('h2','',year),gallery(rows.filter(row => row.date.startsWith(year))));
       content.append(section);
     }
-    if (!rows.length) content.append(el('p','archive-note','No past drawings have been selected yet.'));
+    if (!rows.length) content.append(el('p','archive-note','No past paintings to display.'));
   }
   if(location.hash) {
     let target; try { target = document.getElementById(decodeURIComponent(location.hash.slice(1))); } catch {}
