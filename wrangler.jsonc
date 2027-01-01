@@ -1,0 +1,8 @@
+{
+  "name": "benjaminjaffeshepard",
+  "compatibility_date": "2027-01-01",
+  "assets": {
+    "directory": "./dist",
+    "html_handling": "auto-trailing-slash"
+  }
+}
