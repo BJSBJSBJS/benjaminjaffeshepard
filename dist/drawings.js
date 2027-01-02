@@ -6,12 +6,39 @@
   const date = params.get('date');
   const fmt = new Intl.DateTimeFormat('en-GB', {day:'numeric', month:'long', year:'numeric', timeZone:'UTC'});
   const dateLabel = day => fmt.format(new Date(day + 'T00:00:00Z'));
-  const monthLabel = month => new Intl.DateTimeFormat('en-GB', {month:'long',timeZone:'UTC'}).format(new Date(month + '-01T00:00:00Z'));
   const days = [...new Set(catalogue.map(r => r.date))].sort().reverse();
   const today = days[0];
   const pastDays = days.slice(1);
   const view = requestedView === 'archive' && today && date === today ? 'today' : requestedView;
-  const byDay = new Map(days.map(d => [d, catalogue.filter(r => r.date === d).sort((a,b) => a.archive_id.localeCompare(b.archive_id))]));
+  // Exhibition sequence follows BJS's filename suffixes: a–z, aa–zz, aaa–zzz.
+  // A suffix such as a4 is a fourth-round name; timestamps are archival metadata only.
+  const dateSuffix = /(?:jan(?:uary)?|feb(?:ruary)?|mar(?:ch)?|apr(?:il)?|may|jun(?:e)?|jul(?:y)?|aug(?:ust)?|sep(?:t(?:ember)?)?|oct(?:ober)?|nov(?:ember)?|dec(?:ember)?)[ ._-]*[0-9]{1,2}[ ._-]*([a-z]+)([0-9]*)$/;
+  const cmp = (a,b) => a < b ? -1 : a > b ? 1 : 0;
+  const naturalParts = name => name.toLowerCase().split(/([0-9]+)/);
+  function naturalCompare(a,b) {
+    const x=naturalParts(a), y=naturalParts(b);
+    for(let i=0;i<Math.min(x.length,y.length);i++) {
+      const nx=/^[0-9]+$/.test(x[i]), ny=/^[0-9]+$/.test(y[i]);
+      const c=nx&&ny?cmp(Number(x[i]),Number(y[i])):nx!==ny?(nx?-1:1):cmp(x[i],y[i]);
+      if(c) return c;
+    }
+    return cmp(x.length,y.length) || cmp(a,b);
+  }
+  function filenameOrder(a,b) {
+    const x=a.original_filename, y=b.original_filename;
+    const sx=x.replace(/\.[^.]+$/,'').toLowerCase(), sy=y.replace(/\.[^.]+$/,'').toLowerCase();
+    const mx=sx.match(dateSuffix), my=sy.match(dateSuffix);
+    if(mx&&my) {
+      const round = m => m[2] ? Number(m[2]) : m[1].length;
+      return cmp(round(mx),round(my)) || cmp(mx[1],my[1]) || naturalCompare(x,y) || cmp(a.archive_id,b.archive_id);
+    }
+    if(Boolean(mx)!==Boolean(my)) return mx ? -1 : 1;
+    return naturalCompare(x,y) || cmp(a.archive_id,b.archive_id);
+  }
+  const byDay = new Map(days.map(d => {
+    const rows = catalogue.filter(r => r.date === d);
+    return [d, rows.sort(rows.some(r => r.edition) ? filenameOrder : (a,b) => cmp(a.archive_id,b.archive_id))];
+  }));
   const archiveURL = (day, id) => '?view=archive' + (day ? '&date=' + encodeURIComponent(day) : '') + (id ? '#' + encodeURIComponent(id) : '');
   function el(tag, cls, txt) {
     const node = document.createElement(tag);
@@ -67,7 +94,7 @@
     if (archive) {
       const back = el('nav','archive-back');
       back.setAttribute('aria-label','Archive navigation');
-      back.append(link('← All dates',archiveURL()));
+      back.append(link('← Past Paintings',archiveURL()));
       const position = pastDays.indexOf(day);
       if (position < pastDays.length - 1) back.append(link('← Older date',archiveURL(pastDays[position+1])));
       if (position > 0) back.append(link('Newer date →',archiveURL(pastDays[position-1])));
@@ -77,58 +104,27 @@
     section.append(header,gallery(rows)); content.append(section);
   }
   function displayArchive() {
-    if (!pastDays.length) { content.append(el('p','archive-note','No past exhibition dates yet.')); return; }
-    const pastCount = catalogue.filter(row => row.date !== today);
-    content.append(el('p','archive-note archive-summary',count(pastCount)+' · '+pastDays.length+' dates'));
+    if (!pastDays.length) { content.append(el('p','archive-note','No past paintings to display.')); return; }
     const years = [...new Set(pastDays.map(d => d.slice(0,4)))];
-    const yearNav = el('nav','years archive-years'); yearNav.setAttribute('aria-label','Archive years');
-    const index = el('div','archive-index');
+    const nav = el('nav','years selection-years'); nav.setAttribute('aria-label','Past painting years');
+    years.forEach(year => nav.append(link(year,'#y'+year)));
+    content.append(nav);
     for (const year of years) {
-      yearNav.append(link(year,'#y'+year));
-      const section = el('section','archive-year'); section.id = 'y'+year;
-      section.append(el('h3','',year));
-      const yearDays = pastDays.filter(d => d.startsWith(year));
-      for(const month of [...new Set(yearDays.map(d => d.slice(0,7)))]) {
-        const group = el('section','archive-month');
-        group.append(el('h4','',monthLabel(month)));
-        const list = el('ul','archive-dates');
-        for(const day of yearDays.filter(d => d.startsWith(month))) {
-          const li = el('li');
-          const a = link(dateLabel(day),archiveURL(day),'archive-date');
-          a.append(el('span','archive-count',count(byDay.get(day))));
-          li.append(a); list.append(li);
-        }
-        group.append(list); section.append(group);
-      }
-      index.append(section);
+      const section = el('section','year'); section.id = 'y'+year;
+      const rows = pastDays.filter(d => d.startsWith(year)).flatMap(d => byDay.get(d));
+      section.append(el('h2','',year),gallery(rows));
+      content.append(section);
     }
-    content.append(yearNav,index);
   }
   const active = document.querySelector(view === 'today' ? '#today-tab' : '#past-tab');
   active.setAttribute('aria-current','page');
-  if (view !== 'today') {
-    document.querySelector('#past-tabs').hidden = false;
-    document.querySelector(view === 'archive' ? '#archive-link' : '#selection-tab').setAttribute('aria-current','page');
-  }
   content.replaceChildren();
   if (!catalogue.length) { content.append(el('p','archive-note','No paintings have been catalogued yet.')); return; }
   if (view === 'today') {
     displayDay(today,false);
-  } else if (view === 'archive') {
-    if (byDay.has(date)) displayDay(date,true);
-    else displayArchive();
   } else {
-    const rows = catalogue.filter(row => row.selected && row.date !== today);
-    const years = [...new Set(rows.map(r => r.date.slice(0,4)))].sort().reverse();
-    const nav = el('nav','years selection-years'); nav.setAttribute('aria-label','Past painting years');
-    years.forEach(year => nav.append(link(year,'#y'+year)));
-    content.append(nav);
-    for(const year of years) {
-      const section = el('section','year'); section.id = 'y'+year;
-      section.append(el('h2','',year),gallery(rows.filter(row => row.date.startsWith(year))));
-      content.append(section);
-    }
-    if (!rows.length) content.append(el('p','archive-note','No past paintings to display.'));
+    if (view === 'archive' && byDay.has(date)) displayDay(date,true);
+    else displayArchive();
   }
   if(location.hash) {
     let target; try { target = document.getElementById(decodeURIComponent(location.hash.slice(1))); } catch {}
