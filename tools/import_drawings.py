@@ -5,6 +5,7 @@ Originals stay outside dist; only signed editions are public.
 """
 import argparse, hashlib, io, json, os, re, tempfile, zipfile
 from collections import defaultdict
+from concurrent.futures import ThreadPoolExecutor
 from datetime import date, datetime
 from pathlib import Path
 from PIL import Image
@@ -28,6 +29,25 @@ def write_catalogue(rows):
     serialized = json.dumps(rows, ensure_ascii=False, indent=2) + '\n'
     CATALOGUE.write_text(serialized)
     (DIST / 'drawings-data.js').write_text('window.DRAWINGS_CATALOGUE = ' + serialized.rstrip() + ';\n')
+
+
+# Match display order: a–z, aa–zz, aaa–zzz and numbered rounds (a4, b4).
+DATE_SUFFIX = re.compile(
+    r'(?:jan(?:uary)?|feb(?:ruary)?|mar(?:ch)?|apr(?:il)?|may|jun(?:e)?|jul(?:y)?'
+    r'|aug(?:ust)?|sep(?:t(?:ember)?)?|oct(?:ober)?|nov(?:ember)?|dec(?:ember)?)'
+    r'[ ._-]*[0-9]{1,2}[ ._-]*([a-z]+)([0-9]*)$'
+)
+
+def natural_parts(name):
+    return tuple((0, int(part)) if part.isdigit() else (1, part)
+                 for part in re.split(r'([0-9]+)', name.lower()))
+
+def filename_order(name):
+    match = DATE_SUFFIX.search(Path(name).stem.lower())
+    if match:
+        letters, number = match.groups()
+        return (0, int(number) if number else len(letters), letters, natural_parts(name), name)
+    return (1, 0, '', natural_parts(name), name)
 
 def files(source):
     if source.is_dir():
@@ -74,7 +94,7 @@ def main():
     n = max(day_ids, default=0)
     added = []
     skipped = 0
-    data = sorted(files(args.source), key=lambda x: (x[1], x[0].lower(), x[0]))
+    data = sorted(files(args.source), key=lambda x: filename_order(x[0]))
     for original, modified, raw in data:
         sha = hashlib.sha256(raw).hexdigest()
         if sha in byhash:
@@ -83,7 +103,8 @@ def main():
         slug = re.sub(r'[^a-z0-9._-]+', '-', Path(original.lower()).stem).strip('-')
         filename = f'{day}-{slug}-signed.jpg'
         source_name = f'{day}-{slug}.jpg'
-        if filename in byname or (dest / filename).exists():
+        private_collision = (originals_dir / source_name).exists() and (originals_dir / source_name).read_bytes() != raw
+        if filename in byname or (dest / filename).exists() or private_collision:
             filename = f'{day}-{slug}-{sha[:8]}-signed.jpg'
             source_name = f'{day}-{slug}-{sha[:8]}.jpg'
         if filename in byname or (dest / filename).exists():
@@ -105,13 +126,16 @@ def main():
     # Prepare the entire batch before making any catalogue or public-directory changes.
     with tempfile.TemporaryDirectory(dir=ROOT) as td:
         tmp = Path(td)
-        for record, raw in added:
+        def prepare(item):
+            record, raw = item
             source = tmp / record['source_file']
             source.write_bytes(raw)
             record.update(signed_edition(source,tmp/record['file'],record,args.font))
             prior = originals_dir / record['source_file']
             if prior.exists() and prior.read_bytes() != raw:
                 raise ValueError(f'Private source filename collision: {prior.name}')
+        with ThreadPoolExecutor(max_workers=min(4, os.cpu_count() or 1)) as workers:
+            list(workers.map(prepare, added))
         for record, raw in added:
             source = originals_dir / record['source_file']
             if not source.exists(): source.write_bytes(raw)
