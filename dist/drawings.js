@@ -2,13 +2,15 @@
   const catalogue = window.DRAWINGS_CATALOGUE || [];
   const content = document.querySelector('#drawing-content');
   const params = new URLSearchParams(location.search);
-  const view = ['today','archive','selection'].includes(params.get('view')) ? params.get('view') : (window.DRAWINGS_PREVIEW_DEFAULT || 'selection');
+  const requestedView = ['today','archive','selection'].includes(params.get('view')) ? params.get('view') : (window.DRAWINGS_PREVIEW_DEFAULT || 'archive');
   const date = params.get('date');
   const fmt = new Intl.DateTimeFormat('en-GB', {day:'numeric', month:'long', year:'numeric', timeZone:'UTC'});
   const dateLabel = day => fmt.format(new Date(day + 'T00:00:00Z'));
   const monthLabel = month => new Intl.DateTimeFormat('en-GB', {month:'long',timeZone:'UTC'}).format(new Date(month + '-01T00:00:00Z'));
   const days = [...new Set(catalogue.map(r => r.date))].sort().reverse();
   const today = days[0];
+  const pastDays = days.slice(1);
+  const view = requestedView === 'archive' && today && date === today ? 'today' : requestedView;
   const byDay = new Map(days.map(d => [d, catalogue.filter(r => r.date === d).sort((a,b) => a.archive_id.localeCompare(b.archive_id))]));
   const archiveURL = (day, id) => '?view=archive' + (day ? '&date=' + encodeURIComponent(day) : '') + (id ? '#' + encodeURIComponent(id) : '');
   function el(tag, cls, txt) {
@@ -66,25 +68,26 @@
       const back = el('nav','archive-back');
       back.setAttribute('aria-label','Archive navigation');
       back.append(link('← All dates',archiveURL()));
-      const position = days.indexOf(day);
-      if (position < days.length - 1) back.append(link('← Older date',archiveURL(days[position+1])));
-      if(position > 0) back.append(link('Newer date →',archiveURL(days[position-1])));
+      const position = pastDays.indexOf(day);
+      if (position < pastDays.length - 1) back.append(link('← Older date',archiveURL(pastDays[position+1])));
+      if (position > 0) back.append(link('Newer date →',archiveURL(pastDays[position-1])));
       section.append(back);
     }
     const header = heading(dateLabel(day),count(rows));
-    if(!archive) header.append(link('View in archive',archiveURL(day),'archive-note'));
     section.append(header,gallery(rows)); content.append(section);
   }
   function displayArchive() {
-    content.append(heading('Painting Archive',count(catalogue)+' · '+days.length+' dates'));
-    const years = [...new Set(days.map(d => d.slice(0,4)))];
+    if (!pastDays.length) { content.append(el('p','archive-note','No past exhibition dates yet.')); return; }
+    const pastCount = catalogue.filter(row => row.date !== today);
+    content.append(el('p','archive-note archive-summary',count(pastCount)+' · '+pastDays.length+' dates'));
+    const years = [...new Set(pastDays.map(d => d.slice(0,4)))];
     const yearNav = el('nav','years archive-years'); yearNav.setAttribute('aria-label','Archive years');
     const index = el('div','archive-index');
     for (const year of years) {
       yearNav.append(link(year,'#y'+year));
       const section = el('section','archive-year'); section.id = 'y'+year;
       section.append(el('h3','',year));
-      const yearDays = days.filter(d => d.startsWith(year));
+      const yearDays = pastDays.filter(d => d.startsWith(year));
       for(const month of [...new Set(yearDays.map(d => d.slice(0,7)))]) {
         const group = el('section','archive-month');
         group.append(el('h4','',monthLabel(month)));
@@ -101,8 +104,12 @@
     }
     content.append(yearNav,index);
   }
-  const active = document.querySelector(view === 'archive' ? '#archive-link' : view === 'today' ? '#today-tab' : '#selection-tab');
+  const active = document.querySelector(view === 'today' ? '#today-tab' : '#past-tab');
   active.setAttribute('aria-current','page');
+  if (view !== 'today') {
+    document.querySelector('#past-tabs').hidden = false;
+    document.querySelector(view === 'archive' ? '#archive-link' : '#selection-tab').setAttribute('aria-current','page');
+  }
   content.replaceChildren();
   if (!catalogue.length) { content.append(el('p','archive-note','No paintings have been catalogued yet.')); return; }
   if (view === 'today') {
