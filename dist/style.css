@@ -88,11 +88,13 @@ main { max-width: 1050px; }
 
 /* Drawings: quiet catalogue labels and a dated archive. */
 .drawings .drawing-header { margin-bottom: 22px; max-width: 740px; }
-.drawings .archive-link { color: var(--muted); font-size: 11px; }
-.drawings .archive-link[aria-current="page"] { color: var(--ink); text-decoration: underline; text-underline-offset: 4px; }
 .drawing-tabs { display: flex; flex-wrap: wrap; gap: 12px 24px; max-width: 740px; border-bottom: 1px solid #e6e6e6; margin-bottom: 28px; }
 .drawing-tabs a { display: inline-block; font-size: 12px; line-height: 1.5; padding: 0 0 12px; color: var(--muted); }
 .drawing-tabs a[aria-current="page"] { color: var(--ink); border-bottom: 1px solid var(--ink); margin-bottom: -1px; }
+.past-tabs { flex-wrap: wrap; gap: 12px 24px; margin: -10px 0 22px; max-width: 740px; }
+.past-tabs[hidden] { display: none; }
+.past-tabs a[aria-current="page"] { color: var(--ink); text-decoration: underline; text-underline-offset: 4px; }
+.archive-summary { margin: 0 0 18px; }
 .drawing-section-heading { display: flex; align-items: baseline; flex-wrap: wrap; gap: 7px 17px; margin: 0 0 18px; max-width: 740px; }
 .drawing-section-heading h2 { font-size: 13px; font-weight: normal; margin: 0; }
 .archive-note { color: var(--muted); font-size: 11px; line-height: 1.6; }
